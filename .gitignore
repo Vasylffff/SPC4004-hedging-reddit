@@ -1,0 +1,46 @@
+# --- this project ---
+# 57 MB filtered corpus of raw Reddit text; regenerate with 01_filter_hedges.py
+02_all_hedged.csv
+
+# Local sanitizer (rewrites CSVs into staging/; not part of the analysis)
+_sanitize.py
+staging/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- virtual envs ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- editors / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- notebooks ---
+.ipynb_checkpoints/

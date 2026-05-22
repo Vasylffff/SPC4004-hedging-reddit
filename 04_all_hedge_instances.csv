@@ -1,0 +1,371 @@
+subreddit,token,category,count
+news,i suppose,epistemic,1
+news,might,modal,1
+news,probably,modal,1
+news,could,modal,2
+news,might,modal,1
+news,around,approximator,1
+news,around,approximator,1
+news,could,modal,1
+news,maybe,modal,1
+news,could,modal,1
+news,probably,modal,1
+news,around,approximator,1
+news,could,modal,1
+news,probably,modal,1
+news,possibly,modal,1
+news,i think,epistemic,1
+news,could,modal,1
+news,i guess,epistemic,1
+news,could,modal,1
+news,probably,modal,1
+news,maybe,modal,1
+news,could,modal,1
+news,could,modal,1
+news,may,modal,1
+news,maybe,modal,1
+news,maybe,modal,1
+news,kind of,approximator,1
+news,sorta,approximator,1
+news,maybe,modal,1
+news,probably,modal,1
+news,i feel,epistemic,1
+news,could,modal,1
+news,may,modal,1
+news,i think,epistemic,1
+news,could,modal,1
+news,probably,modal,1
+news,probably,modal,1
+news,may,modal,1
+news,kind of,approximator,1
+news,maybe,modal,1
+news,could,modal,2
+news,could,modal,1
+news,maybe,modal,1
+news,i feel,epistemic,1
+news,could,modal,1
+news,could,modal,2
+news,possibly,modal,1
+news,might,modal,2
+news,around,approximator,1
+news,i feel,epistemic,1
+news,possibly,modal,1
+news,could,modal,1
+news,around,approximator,1
+news,around,approximator,1
+news,could,modal,1
+news,i feel,epistemic,1
+news,i think,epistemic,1
+news,may,modal,1
+news,could,modal,1
+news,kinda,approximator,1
+news,maybe,modal,1
+news,maybe,modal,1
+news,could,modal,1
+news,could,modal,1
+news,probably,modal,1
+news,probably,modal,1
+news,maybe,modal,1
+news,may,modal,1
+news,could,modal,1
+news,i think,epistemic,1
+news,could,modal,1
+news,probably,modal,1
+news,could,modal,1
+news,maybe,modal,1
+news,kind of,approximator,1
+news,probably,modal,1
+news,could,modal,1
+news,probably,modal,1
+news,around,approximator,1
+news,might,modal,1
+news,probably,modal,1
+news,might,modal,1
+news,maybe,modal,1
+news,i think,epistemic,1
+news,might,modal,1
+news,probably,modal,1
+news,probably,modal,1
+news,maybe,modal,1
+news,i think,epistemic,1
+news,probably,modal,1
+news,could,modal,1
+news,around,approximator,1
+news,could,modal,1
+news,maybe,modal,1
+news,probably,modal,1
+news,might,modal,1
+news,could,modal,1
+news,kind of,approximator,1
+news,might,modal,1
+news,could,modal,1
+news,probably,modal,1
+news,kind of,approximator,1
+news,sort of,approximator,1
+news,may,modal,1
+news,i believe,epistemic,1
+news,around,approximator,1
+news,probably,modal,1
+news,around,approximator,1
+news,probably,modal,1
+news,i guess,epistemic,1
+news,i think,epistemic,2
+news,could,modal,1
+news,i think,epistemic,1
+news,probably,modal,1
+news,around,approximator,2
+news,kind of,approximator,1
+news,probably,modal,1
+news,i think,epistemic,1
+news,could,modal,1
+news,kinda,approximator,1
+news,kind of,approximator,1
+politics,could,modal,1
+politics,perhaps,modal,1
+politics,around,approximator,1
+politics,could,modal,1
+politics,could,modal,1
+politics,kind of,approximator,1
+politics,i guess,epistemic,1
+politics,maybe,modal,1
+politics,kind of,approximator,1
+politics,probably,modal,1
+politics,kind of,approximator,1
+politics,i feel,epistemic,1
+politics,maybe,modal,2
+politics,around,approximator,1
+politics,i think,epistemic,1
+politics,could,modal,1
+politics,around,approximator,1
+politics,i think,epistemic,1
+politics,may,modal,1
+politics,probably,modal,1
+politics,probably,modal,1
+politics,could,modal,1
+politics,probably,modal,1
+politics,sorta,approximator,1
+politics,could,modal,1
+politics,might,modal,1
+politics,could,modal,1
+politics,around,approximator,1
+politics,kinda,approximator,1
+politics,could,modal,1
+politics,probably,modal,1
+politics,maybe,modal,1
+politics,may,modal,1
+politics,maybe,modal,2
+politics,around,approximator,1
+politics,maybe,modal,1
+politics,could,modal,1
+politics,around,approximator,1
+politics,may,modal,1
+politics,i guess,epistemic,1
+politics,around,approximator,1
+politics,i feel,epistemic,1
+politics,i think,epistemic,1
+politics,around,approximator,1
+politics,probably,modal,1
+politics,could,modal,1
+politics,around,approximator,1
+politics,may,modal,2
+politics,could,modal,2
+politics,i feel,epistemic,1
+politics,kind of,approximator,2
+politics,probably,modal,1
+politics,i think,epistemic,1
+politics,maybe,modal,1
+politics,probably,modal,1
+politics,i think,epistemic,1
+politics,might,modal,1
+politics,might,modal,1
+politics,may,modal,1
+politics,could,modal,1
+politics,could,modal,1
+politics,probably,modal,1
+politics,might,modal,1
+politics,probably,modal,1
+politics,i feel,epistemic,1
+politics,somewhat,approximator,1
+politics,i feel,epistemic,1
+politics,somewhat,approximator,1
+politics,kind of,approximator,1
+politics,i feel,epistemic,1
+politics,maybe,modal,1
+politics,kind of,approximator,1
+politics,could,modal,1
+politics,could,modal,1
+politics,could,modal,1
+politics,i think,epistemic,1
+politics,may,modal,1
+politics,probably,modal,1
+politics,i guess,epistemic,1
+politics,maybe,modal,1
+politics,probably,modal,1
+politics,kind of,approximator,1
+politics,kind of,approximator,1
+politics,kind of,approximator,1
+politics,i think,epistemic,1
+politics,kind of,approximator,1
+politics,could,modal,1
+politics,may,modal,2
+politics,around,approximator,1
+politics,i think,epistemic,1
+politics,could,modal,1
+politics,kind of,approximator,1
+politics,might,modal,1
+politics,imo,epistemic,1
+politics,maybe,modal,1
+politics,kind of,approximator,1
+politics,may,modal,1
+politics,might,modal,1
+politics,perhaps,modal,1
+politics,i think,epistemic,1
+politics,i think,epistemic,1
+politics,around,approximator,2
+politics,maybe,modal,1
+politics,sort of,approximator,1
+politics,i think,epistemic,1
+politics,could,modal,1
+politics,around,approximator,2
+politics,i think,epistemic,1
+politics,sort of,approximator,1
+politics,could,modal,1
+politics,i think,epistemic,1
+politics,probably,modal,1
+politics,might,modal,1
+politics,i think,epistemic,1
+politics,around,approximator,1
+politics,might,modal,1
+politics,might,modal,1
+politics,could,modal,1
+politics,probably,modal,1
+politics,could,modal,1
+politics,around,approximator,1
+politics,probably,modal,1
+politics,might,modal,1
+politics,might,modal,1
+technology,could,modal,1
+technology,possibly,modal,1
+technology,possibly,modal,1
+technology,i guess,epistemic,1
+technology,might,modal,1
+technology,possibly,modal,1
+technology,i feel,epistemic,1
+technology,kinda,approximator,1
+technology,maybe,modal,1
+technology,i think,epistemic,1
+technology,might,modal,1
+technology,around,approximator,1
+technology,maybe,modal,1
+technology,could,modal,1
+technology,more or less,approximator,1
+technology,kind of,approximator,1
+technology,i think,epistemic,1
+technology,imo,epistemic,1
+technology,around,approximator,1
+technology,i feel,epistemic,1
+technology,might,modal,1
+technology,around,approximator,1
+technology,could,modal,1
+technology,probably,modal,1
+technology,could,modal,1
+technology,perhaps,modal,1
+technology,i think,epistemic,1
+technology,could,modal,1
+technology,imo,epistemic,1
+technology,i feel,epistemic,1
+technology,probably,modal,1
+technology,maybe,modal,1
+technology,maybe,modal,1
+technology,i think,epistemic,1
+technology,around,approximator,1
+technology,probably,modal,1
+technology,i believe,epistemic,1
+technology,i believe,epistemic,2
+technology,probably,modal,1
+technology,may,modal,1
+technology,i think,epistemic,1
+technology,i guess,epistemic,1
+technology,maybe,modal,1
+technology,kind of,approximator,1
+technology,around,approximator,2
+technology,possibly,modal,1
+technology,probably,modal,1
+technology,maybe,modal,1
+technology,could,modal,1
+technology,probably,modal,1
+technology,around,approximator,1
+technology,could,modal,1
+technology,probably,modal,1
+technology,might,modal,1
+technology,kind of,approximator,1
+technology,sort of,approximator,1
+technology,maybe,modal,1
+technology,might,modal,1
+technology,could,modal,1
+technology,could,modal,1
+technology,probably,modal,1
+technology,could,modal,2
+technology,might,modal,1
+technology,i believe,epistemic,1
+technology,i feel,epistemic,1
+technology,maybe,modal,1
+technology,probably,modal,2
+technology,sort of,approximator,1
+technology,i think,epistemic,3
+technology,could,modal,1
+technology,maybe,modal,1
+technology,could,modal,1
+technology,could,modal,1
+technology,i guess,epistemic,1
+technology,kind of,approximator,1
+technology,i guess,epistemic,1
+technology,could,modal,1
+technology,could,modal,1
+technology,around,approximator,1
+technology,i feel,epistemic,1
+technology,around,approximator,1
+technology,might,modal,1
+technology,maybe,modal,1
+technology,i guess,epistemic,1
+technology,probably,modal,1
+technology,imo,epistemic,1
+technology,maybe,modal,1
+technology,imo,epistemic,1
+technology,kinda,approximator,1
+technology,maybe,modal,1
+technology,probably,modal,1
+technology,i think,epistemic,1
+technology,may,modal,1
+technology,around,approximator,1
+technology,might,modal,1
+technology,could,modal,1
+technology,maybe,modal,1
+technology,probably,modal,1
+technology,might,modal,1
+technology,could,modal,1
+technology,might,modal,1
+technology,could,modal,1
+technology,could,modal,1
+technology,may,modal,1
+technology,maybe,modal,1
+technology,imo,epistemic,1
+technology,could,modal,1
+technology,i think,epistemic,1
+technology,may,modal,1
+technology,kind of,approximator,1
+technology,around,approximator,1
+technology,i think,epistemic,1
+technology,may,modal,1
+technology,probably,modal,1
+technology,somewhat,approximator,1
+technology,around,approximator,2
+technology,i think,epistemic,1
+technology,kind of,approximator,1
+technology,could,modal,1
+technology,perhaps,modal,1
+technology,around,approximator,1
+technology,i think,epistemic,1
+technology,i think,epistemic,1
+technology,around,approximator,1
+technology,i guess,epistemic,1

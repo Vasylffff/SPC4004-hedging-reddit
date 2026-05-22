@@ -1,0 +1,133 @@
+comment_id,sent_text,n_hedges,classes,tokens
+2,I think Starcraft's success as the first real esport killed it before that I think.,2,"['shield', 'shield']","['i think', 'i think']"
+3,"**Developer writes:**
+
+> Yesterday, March 27th 2026, with no forewarning, I was invited to a meeting and promptly told that, in an effort to 'make the company more effective' and 'save finances', as o",2,"['approximator', 'authorial-doubt']","['about', 'might']"
+4,Looks really good I think the kid will love it and I’ll probably enjoy it to.,2,"['shield', 'plausibility']","['i think', 'probably']"
+9,I think about part 2's multi-player all the time.,2,"['shield', 'approximator']","['i think', 'about']"
+10,But everything I've heard about it tells me Kliff just kind of...,2,"['approximator', 'approximator']","['about', 'kind of']"
+17,"(1 per engine.)  Maybe they quit, or maybe they were laid off, or maybe the were re-assigned.",3,"['plausibility', 'plausibility', 'plausibility']","['maybe', 'maybe', 'maybe']"
+18,"At best I think this might encourage some interesting incrementals, and there's a lot worse I could imagine happening with this incentive model.",3,"['shield', 'authorial-doubt', 'authorial-doubt']","['i think', 'might', 'could']"
+30,"I also understand that this kind of horizontal balancing can be good for the game in terms of casual playerbase, but seeing they don't really wanna engage in PvP, might as well make purple gear strong",2,"['approximator', 'authorial-doubt']","['kind of', 'might']"
+33,(Maybe this could be an extra plotline?),2,"['authorial-doubt', 'plausibility']","['could', 'maybe']"
+36,"I made a comparison between this and Assassin's Creed Shadows in another comment, so I'll just paste it here:
+
+People talk down on overly-scaled games, but I think scale can be a boon and Crimson Dese",2,"['shield', 'approximator']","['i think', 'kind of']"
+36,"The more I play it, the more I can't help but boil the game down to ""Best exploration I've had in a videogame so far, bar maybe Breath of the Wild, but mid-everything-else""
+
+Last year there was this i",2,"['authorial-doubt', 'plausibility']","['could', 'maybe']"
+37,One step even further would be if games could compile shaders on first install (maybe having Steam or Epic or whatever doing it as a part of the download/install process).,2,"['authorial-doubt', 'plausibility']","['could', 'maybe']"
+39,"I could swear I saw and even played a demo for this exact same game but as a mad max sort of StS like, but all the exact same mechanics.",2,"['approximator', 'authorial-doubt']","['sort of', 'could']"
+46,"I'm lucky to be somewhere that actually cares about retaining people, but someone else in my position could easily be left high and dry once their specialty was no longer needed.",2,"['approximator', 'authorial-doubt']","['about', 'could']"
+48,"**Developer writes:**
+
+> Yesterday, March 27th 2026, with no forewarning, I was invited to a meeting and promptly told that, in an effort to 'make the company more effective' and 'save finances', as o",2,"['approximator', 'authorial-doubt']","['about', 'might']"
+49,"There is an installation guide on the OpenGoal site, and I think a few of the devs may have even made installation videos.",2,"['shield', 'authorial-doubt']","['i think', 'may']"
+54,"Used to be you got maybe a snippet or two, maybe a demo of an ""early version"" of the game.",2,"['plausibility', 'plausibility']","['maybe', 'maybe']"
+55,"Imo, part of this is because the overwhelming majority of people will play maybe a few objectively terrible games in their life.",2,"['plausibility', 'emotional-shield']","['maybe', 'imo']"
+60,Fleet is probably about the same though.,2,"['approximator', 'plausibility']","['about', 'probably']"
+62,"I poked fun at him about the company going under, and he said something along the lines of ""the game is still alive, isn't it?""
+
+I think about that every time I hear about the game now.",4,"['shield', 'approximator', 'approximator', 'approximator']","['i think', 'about', 'about', 'about']"
+68,"I will mentally register the game is being worked on, but I won't go reading any details, because A) it might change, B) it might get cancelled or C) it may be delayed so much I'll die of old age befo",3,"['authorial-doubt', 'authorial-doubt', 'authorial-doubt']","['might', 'might', 'may']"
+73,"It's just kinda funny playing a game and being like, ""Oh, yup, there's Erica."" Kinda the same with Noshir Dalal, though he's great too.",2,"['approximator', 'approximator']","['kinda', 'kinda']"
+74,It probably took me until about day 8 or 9 to wrap my head around it.,2,"['approximator', 'plausibility']","['about', 'probably']"
+81,"Maybe it's just me, or even the subreddits I browse, but I feel like it should be the exact opposite.",2,"['plausibility', 'emotional-shield']","['maybe', 'i feel']"
+83,"Like, I've willingly played the game for 70ish hours, but I think I might hate it?",2,"['shield', 'authorial-doubt']","['i think', 'might']"
+83,"There are so many bad design decisions (shoutout in particular to unlimited inventory healing, the worst healing system a game can possibly have), but something about the core exploration is compellin",2,"['approximator', 'plausibility']","['about', 'possibly']"
+85,"Seems like some sort of ""miquella ending"" that got cut in order to make way for the DLC which sort of revolves around miquella.",3,"['approximator', 'approximator', 'approximator']","['sort of', 'sort of', 'around']"
+91,"I guess if you want to spend your entire time with a game you paid for watching a slideshow just to get at the devs you could do that, but I doubt enough will to bias the results.",2,"['shield', 'authorial-doubt']","['i guess', 'could']"
+99,All it may take is one youtuber or streamer to talk about your game and its off to the races but HOPING for them  is never a business plan.,2,"['approximator', 'authorial-doubt']","['about', 'may']"
+103,If that happens this war could be far more disastrous than anyone could have imagined for the US.,2,"['authorial-doubt', 'authorial-doubt']","['could', 'could']"
+112,"I think it was first Rolling Stone that wrote about it YEARS ago, the bodies showing up.",2,"['shield', 'approximator']","['i think', 'about']"
+115,Kristi Noem could not possible care less about your husband.,2,"['approximator', 'authorial-doubt']","['about', 'could']"
+118,Oh THAT may be what got the Quebecois so steamed about it.,2,"['approximator', 'authorial-doubt']","['about', 'may']"
+120,"If it’s ""water is wet"" obvious, maybe that’s the part we should be worried about.",2,"['approximator', 'plausibility']","['about', 'maybe']"
+125,Sometimes I feel like I can't do anything to help these kids to thrive due to just about everything in our current situation.,2,"['approximator', 'emotional-shield']","['about', 'i feel']"
+127,The only thing I think they’d accept would be for them to remove the helmet in a vacuum and even then they’d probably think “man how’d they fake this?”,2,"['shield', 'plausibility']","['i think', 'probably']"
+130,Trump and hegseth kind of forgot about the Iranian air defense.,2,"['approximator', 'approximator']","['about', 'kind of']"
+139,Though it might or might not affect his citizenship in ways i'm not knowledgeable enough about.,2,"['authorial-doubt', 'authorial-doubt']","['might', 'might']"
+151,Maybe someone should have warned him about scenarios like this.,2,"['approximator', 'plausibility']","['about', 'maybe']"
+158,"(This lawsuit was dismissed in its entirety by the judge.)
+
+At this point, the whole controversy feels like one big fat mess that could easily be resolved by California CRD concluding its investigatio",2,"['authorial-doubt', 'authorial-doubt']","['could', 'may']"
+159,The only thing I think they’d accept would be for them to remove the helmet in a vacuum and even then they’d probably think “man how’d they fake this?”,2,"['shield', 'plausibility']","['i think', 'probably']"
+168,"It's not about the payment, it's about the request.",2,"['approximator', 'approximator']","['about', 'about']"
+169,"I think a lot of people thought it was just about kicking young, able bodied basement dwellers off Medicaid.",2,"['shield', 'approximator']","['i think', 'about']"
+172,“Ministry is no longer financially sustainable” is such a bleak way to say “we ran out of money while feeding hungry people.” Local mutual aid groups are probably about to get absolutely slammed.,2,"['approximator', 'plausibility']","['about', 'probably']"
+188,Unfortunately trump will probably parade this guy around as a propaganda machine,2,"['approximator', 'plausibility']","['around', 'probably']"
+194,"This is great news for those around that age who are already employed, but bad news for future kids around that age.",2,"['approximator', 'approximator']","['around', 'around']"
+201,"Death will insure most of the ancient codgers who voted for him and his party over the last three cycles will not be around to witness the decline, and rapid, perhaps irreversible “ungreatening” of Am",2,"['approximator', 'plausibility']","['around', 'perhaps']"
+209,Maybe I feel like these papers look a little fake today.,2,"['plausibility', 'emotional-shield']","['maybe', 'i feel']"
+216,"She could just look for a librarian job there, and probably get paid better.",2,"['authorial-doubt', 'plausibility']","['could', 'probably']"
+218,You could give literally zero fucks about wildlife *and still support shit like this*...,2,"['approximator', 'authorial-doubt']","['about', 'could']"
+231,I guess some dude walking around in it trick or treating on a night for kids to go out wouldn’t be a big deal.,2,"['shield', 'approximator']","['i guess', 'around']"
+233,"I mean if a convicted murderer went around saying that the victim deserves to die and that they felt absolutely no remorse, I think that factors into the sentencing.",2,"['shield', 'approximator']","['i think', 'around']"
+235,"*“You could not feel more superfluous in terms of making fun of the president because the Trump administration is an 18-wheeler full of monkeys and PCP that has crashed into a train full of diarrhea, ",3,"['approximator', 'approximator', 'authorial-doubt']","['about', 'around', 'could']"
+236,[May Day](https://www.npr.org/2022/04/30/1095729592/what-is-may-day-history).,2,"['authorial-doubt', 'authorial-doubt']","['may', 'may']"
+238,"I feel like the kind of people who struggle to make it to the polls on Election Day are the exact kind of people who usually end up working on Federal Holidays, so making Election Day a holiday doesn'",3,"['approximator', 'approximator', 'emotional-shield']","['kind of', 'kind of', 'i feel']"
+240,"Regardless of how you feel about Booker, I think he's  making a good point, **and we know WHY!**
+
+Snippet:
+
+* Sen.",2,"['shield', 'approximator']","['i think', 'about']"
+243,"I think Vance is trying to keep it together to next January, but this current him wanting to nuke Iran on top of his deteriorating health might push up the time table.",2,"['shield', 'authorial-doubt']","['i think', 'might']"
+245,"Trump is too much of a narcissist to worry about it, I'm guessing, But some Republicans in Congress are more likely to be tuned in and may exert pressure on him between now and then.",2,"['approximator', 'authorial-doubt']","['about', 'may']"
+258,"I think that he probably already says it *privately*, but it’s anyone’s guess when the dementia will cause him to say it *publicly*
+
+Hell, it may have already happened, but got covered up",3,"['shield', 'authorial-doubt', 'plausibility']","['i think', 'may', 'probably']"
+270,But I think there is a reason Bernie could relate to people you never would expect to root for him.,2,"['shield', 'authorial-doubt']","['i think', 'could']"
+272,"IMO remove the current Right-Wing government, and maybe something better can come out of the Knesset.",2,"['plausibility', 'emotional-shield']","['maybe', 'imo']"
+275,"However, given that the attacker was directly motivated by the deaths of his niece and nephew due to an Israeli airstrike in Lebanon, perhaps bringing the genocidal apartheid state under control and s",2,"['authorial-doubt', 'plausibility']","['might', 'perhaps']"
+280,Is there anything about JD's life that shows he has any sort of sincere faith or is this just a grift?,2,"['approximator', 'approximator']","['about', 'sort of']"
+300,What could possibly go wrong by using a tool developed by billionaires to inform yourself?,2,"['authorial-doubt', 'plausibility']","['could', 'possibly']"
+308,I think it's real to be pissed about this as there is simply zero trust that any of the potential benefits will ever be passed to consumers.,2,"['shield', 'approximator']","['i think', 'about']"
+310,But you could more or less play Sonic on a 486 and that's all that most people cared about.,3,"['approximator', 'approximator', 'authorial-doubt']","['more or less', 'about', 'could']"
+331,"I believe in God
+
+And I believe that God
+
+Believes in Claude  
+/s",2,"['shield', 'shield']","['i believe', 'i believe']"
+335,I guess maybe the Enron guys in 2002?,2,"['shield', 'plausibility']","['i guess', 'maybe']"
+337,"It draws a line around what can and can’t be done going forward, especially around targeting funding based on viewpoint.",2,"['approximator', 'approximator']","['around', 'around']"
+341,"I’d love an NBA refbot that could count the number of steps a player takes, but that level of math is probably impossible.",2,"['authorial-doubt', 'plausibility']","['could', 'probably']"
+343,"I’d love an NBA refbot that could count the number of steps a player takes, but that level of math is probably impossible.",2,"['authorial-doubt', 'plausibility']","['could', 'probably']"
+350,"True (if anything I'd say it's a question on the purpose of the facility if it's storage or compute, although truthfully you could probably single which ones out by a W/M^2 requirement)
+
+But if it's a",2,"['authorial-doubt', 'plausibility']","['could', 'probably']"
+357,You could use that argument about anything though couldnt you.,2,"['approximator', 'authorial-doubt']","['about', 'could']"
+372,Maybe it’s tin foil hat stuff but something always just seemed really off about this whole situation.,2,"['approximator', 'plausibility']","['about', 'maybe']"
+373,Kinda the dietary fiber cheat imo; all I gotta do is consistently eat 1 wrap a day.,2,"['approximator', 'emotional-shield']","['kinda', 'imo']"
+375,"An outcomes-focused framing isn't naive, it's probably how most people *should* think about AI in practical contexts.",2,"['approximator', 'plausibility']","['about', 'probably']"
+376,"It is sad how few people know just how amazing the Voyager program still is
+
+While they sit around being amazed by chocolate on Pringles or whatever the latest brain eating rot is out there, truly ama",2,"['shield', 'approximator']","['i think', 'around']"
+391,"(Ok, they probably should have used ""may"" and not ""will"", I'll give you that.)
+
+Is that any more wrong than saying ""cigarettes will kill you"".",2,"['authorial-doubt', 'plausibility']","['may', 'probably']"
+391,"EDIT: Somewhat off topic, but: While I too share Reddit's distrust of the common man, I think even the common man understands that AI is unlikely to possess moral agency that way.",2,"['shield', 'approximator']","['i think', 'somewhat']"
+400,The F-35 may have been doing something probably a bit stupid to get hit like that.,2,"['authorial-doubt', 'plausibility']","['may', 'probably']"
+411,I believe the Busheher plant is a civilian nuclear plant and it’s been around since the Shah so it’s not exactly a secret.,2,"['shield', 'approximator']","['i believe', 'around']"
+440,"And frankly, if the Europeans had been a little more independent, and a little more willing to stand up, then maybe we could have saved the entire world from the strategic disaster that was the Americ",2,"['authorial-doubt', 'plausibility']","['could', 'maybe']"
+440,"I remembered this quote from JD Vance from last year and posted it in another thread:
+
+>""I think a lot of European nations were right about our invasion of Iraq.",2,"['shield', 'approximator']","['i think', 'about']"
+446,"Seriously, i feel desperate that i have to keep telling my parents about AI gen fake reels , stories that are made up or not existed.",2,"['approximator', 'emotional-shield']","['about', 'i feel']"
+448,"May Russia’s downfall come quickly or better yet, may Putin get too close to his own window.",2,"['authorial-doubt', 'authorial-doubt']","['may', 'may']"
+451,The number of schools is dwindling but I think there are still about 100 of them left.,2,"['shield', 'approximator']","['i think', 'about']"
+452,"I think that could happen if a foreign superpower repeatedly bombed the crap out of Morrocco, and murdered the country's leader and three steps of inherited power.",2,"['shield', 'authorial-doubt']","['i think', 'could']"
+465,Now Lebanon is about to have 15% of its land occupied and Israel may do a Sinai on Lebanon.,2,"['approximator', 'authorial-doubt']","['about', 'may']"
+467,"Seriously, i feel desperate that i have to keep telling my parents about AI gen fake reels , stories that are made up or not existed.",2,"['approximator', 'emotional-shield']","['about', 'i feel']"
+468,Just to also vent I guess it has been so irritating to watch conservatives turn against the military for years and make long speeches about how we need to become isolationist again to then just turn a,3,"['shield', 'approximator', 'approximator']","['i guess', 'about', 'around']"
+471,I don't want to put words in your mouth here but are you suggesting that Iran might resort to what could be interpreted as large scale attacks on American soil?,2,"['authorial-doubt', 'authorial-doubt']","['might', 'could']"
+479,"https://www.businessinsider.com/russias-ex-president-ukraine-might-not-even-exist-on-the-world-map-in-2-years-2022-6
+
+> Dmitry Medvedev ""Ukraine might not exist in two years""
+
+https://www.atlanticcoun",2,"['authorial-doubt', 'authorial-doubt']","['might', 'might']"
+479,"maybe, it depends, could be ok, may not be.",3,"['authorial-doubt', 'authorial-doubt', 'plausibility']","['could', 'may', 'maybe']"
+481,"To be fair, Putin could probably put back some nuclear missiles in Cuba and Trump wouldn't mind.",2,"['authorial-doubt', 'plausibility']","['could', 'probably']"
+482,As time goes on it seems that they completely failed to grasp the difference between what they could do in Venezuela and what they could do in Iran.,2,"['authorial-doubt', 'authorial-doubt']","['could', 'could']"
+494,">“I think that people can see that what Trump has done in the Middle East is going to cause economic challenges all around the world, with potentially higher inflation, weaker growth and weaker tax re",2,"['shield', 'approximator']","['i think', 'around']"
+495,"This war might literally be Trump’s undoing, a country completely ‘defeated’ does not reject a temporary ceasefire that could allow them to reorient",2,"['authorial-doubt', 'authorial-doubt']","['might', 'could']"

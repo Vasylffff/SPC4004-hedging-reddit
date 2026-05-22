@@ -1,0 +1,946 @@
+comment_id,subreddit,word_count,token,sm_class,sent_text,relative_pos,position_class,strength,vader_compound,sentiment_polarity,next_word_class,has_fta,has_first_person,has_negation
+0,games,71,kinda,approximator,"I was kinda expecting just ""more Mortal Shell"" but this is actually looking damn impressive.",0.076,initial,1,0.2263,positive,verb_form,False,True,False
+1,games,32,i think,shield,They are obviously keeping a lot under wraps but I think there will be a lot of enemy variety.,0.521,medial,2,-0.6956,negative,other,False,True,False
+1,games,32,probably,plausibility,There will probably be a lot of powers and combinations too,0.186,initial,1,0.0,neutral,auxiliary_VP,False,False,False
+2,games,30,i think,shield,I think Starcraft's success as the first real esport killed it before that I think.,0.0,initial,2,-0.2023,negative,other,False,True,False
+2,games,30,i think,shield,I think Starcraft's success as the first real esport killed it before that I think.,0.904,final,2,-0.2023,negative,other,False,True,False
+3,games,131,about,approximator,"**Developer writes:**
+
+> Yesterday, March 27th 2026, with no forewarning, I was invited to a meeting and promptly told that, in an effort to 'make the company more effective' and 'save finances', as o",0.66,medial,1,0.6865,positive,none,True,True,True
+3,games,131,might,authorial-doubt,"**Developer writes:**
+
+> Yesterday, March 27th 2026, with no forewarning, I was invited to a meeting and promptly told that, in an effort to 'make the company more effective' and 'save finances', as o",0.925,final,2,0.6865,positive,none,True,True,True
+3,games,131,might,authorial-doubt,"It had, of course, crossed my mind many times, but I naively thought my work at WHS was valued enough that I might not be at immediate risk",0.784,medial,2,0.296,positive,other,False,True,True
+4,games,44,i think,shield,Looks really good I think the kid will love it and I’ll probably enjoy it to.,0.234,medial,2,0.8908,positive,determiner_NP,False,True,False
+4,games,44,probably,plausibility,Looks really good I think the kid will love it and I’ll probably enjoy it to.,0.727,medial,1,0.8908,positive,other,False,True,False
+5,games,177,around,approximator,Digital goods should have more laws around them that protect the consumer.,0.541,medial,1,0.3818,positive,other,False,False,False
+6,games,268,i guess,shield,I guess my main point is not that anyone should do this.,0.125,initial,2,0.0,neutral,determiner_NP,False,True,True
+6,games,268,about,approximator,"The article itself even touches on how this is already at a point where you cant batch script the HV off, play, batch it all back on and go about your business.",0.906,final,1,0.34,positive,determiner_NP,False,False,False
+6,games,268,around,approximator,"Getting a cracked game from a stranger with a decades long reputation isn't a guarantee, but we are now approaching the level of safety we are all at, running around the net or downloading anything re",0.795,medial,1,0.5155,positive,determiner_NP,False,False,False
+6,games,268,could,authorial-doubt,"haha Most of the piracy scene has moved on to private trackers where the community is highly selective as to who can upload these titles or anything else that could be sensitive, like programs.",0.834,final,2,0.6705,positive,auxiliary_VP,False,False,False
+6,games,268,could,authorial-doubt,Plenty of folks in the world who could never afford to play the latest titles.,0.513,medial,2,-0.2584,negative,other,False,False,True
+6,games,268,i feel,emotional-shield,"I feel like the comments, whenever this new method gets brought up, really just out redditors as being fully disconnected from the current pirating scene.",0.0,initial,3,0.3612,positive,other,False,True,False
+7,games,29,could,authorial-doubt,"Like, it could seriously pass for an entire game being made based on that one set.",0.122,initial,2,0.2023,positive,adverb,False,False,False
+8,games,40,could,authorial-doubt,"More broadly, there's a larger group of people who will buy a game then run it however it runs (""Wish it ran better but medium at 40~60 ain't so bad"") that could be dissuaded by seeing that data befor",0.746,medial,2,0.826,positive,auxiliary_VP,False,False,False
+9,games,29,i think,shield,I think about part 2's multi-player all the time.,0.0,initial,2,0.0,neutral,other,False,True,False
+9,games,29,about,approximator,I think about part 2's multi-player all the time.,0.163,initial,1,0.0,neutral,other,False,True,False
+9,games,29,could,authorial-doubt,It could've been truly incredible given how fantastic the main story's gameplay is.,0.036,initial,2,0.7759,positive,none,False,False,False
+10,games,35,about,approximator,But everything I've heard about it tells me Kliff just kind of...,0.431,medial,1,0.6808,positive,pronoun_subject,False,True,False
+10,games,35,kind of,approximator,But everything I've heard about it tells me Kliff just kind of...,0.877,final,1,0.6808,positive,none,False,True,False
+11,games,55,i feel,emotional-shield,"I feel like they mentioned that at some point before the game launched, I really hope they go through with it later.",0.0,initial,3,0.7346,positive,other,False,True,False
+12,games,91,sort of,approximator,"A lot of games either don't or struggle to really maintain the pace while keeping pressure on the player, and Doom Eternal really came up with a system that once you get used to it sort of automatical",0.661,medial,1,-0.4475,negative,other,False,False,False
+13,games,83,around,approximator,A lot of very short indie horror games are also in the ball-park of around 1.5hrs.,0.841,final,1,-0.6077,negative,other,False,False,False
+14,games,54,kinda,approximator,Honestly being 50 hours in its kinda true.,0.738,medial,1,0.6712,positive,other,False,False,False
+14,games,54,kinda,approximator,Crimson Desert is kinda animal crossing of action rpg.,0.37,medial,1,0.0,neutral,other,False,False,False
+15,games,57,maybe,plausibility,"Like maybe employee A has terminal cancer, and employee B has a kid that has a disease that will die if they get laid off.",0.041,initial,1,-0.7783,negative,other,False,False,False
+16,games,63,could,authorial-doubt,You could do stuff like jam guns and explode grenades midair.,0.098,initial,2,0.3612,positive,auxiliary_VP,False,False,False
+17,games,107,probably,plausibility,Sounds like there were probably at least 4 project managers.,0.4,medial,1,0.3612,positive,other,False,False,False
+17,games,107,probably,plausibility,"We need to switch to something more approachable.""  
+
+If nobody had a clear vision of the game that they were willing to stake their job on, they probably didn't defend any particular vision of the ga",0.534,medial,1,0.6808,positive,other,False,False,True
+17,games,107,maybe,plausibility,"(1 per engine.)  Maybe they quit, or maybe they were laid off, or maybe the were re-assigned.",0.204,medial,1,0.0,neutral,pronoun_subject,False,False,False
+17,games,107,maybe,plausibility,"(1 per engine.)  Maybe they quit, or maybe they were laid off, or maybe the were re-assigned.",0.419,medial,1,0.0,neutral,pronoun_subject,False,False,False
+17,games,107,maybe,plausibility,"(1 per engine.)  Maybe they quit, or maybe they were laid off, or maybe the were re-assigned.",0.731,medial,1,0.0,neutral,pronoun_subject,False,False,False
+18,games,74,i think,shield,"At best I think this might encourage some interesting incrementals, and there's a lot worse I could imagine happening with this incentive model.",0.062,initial,2,0.8743,positive,determiner_NP,False,True,False
+18,games,74,might,authorial-doubt,"At best I think this might encourage some interesting incrementals, and there's a lot worse I could imagine happening with this incentive model.",0.153,initial,2,0.8743,positive,other,False,True,False
+18,games,74,could,authorial-doubt,"At best I think this might encourage some interesting incrementals, and there's a lot worse I could imagine happening with this incentive model.",0.66,medial,2,0.8743,positive,other,False,True,False
+19,games,28,i think,shield,"I think the Nostalgia doesn't hits that hard for me, because I didn't need a new Chloe 😅",0.0,initial,2,0.4207,positive,determiner_NP,False,True,False
+20,games,127,about,approximator,"I stopped for about 4 years and got back into it a couple of months ago, and it's still just as bad.",0.15,initial,1,-0.6597,negative,other,False,True,False
+20,games,127,kinda,approximator,It's like some kinda sad joke.,0.533,medial,1,0.1567,positive,other,False,False,False
+21,games,92,i feel,emotional-shield,I feel like the start of season 2 and well timed free weekend+sale can make people give it a shot.,0.0,initial,3,0.7845,positive,other,False,True,False
+22,games,86,could,authorial-doubt,"Instead of things that could improve the mid game (NPCs, hordes), they rather just rework existing systems to make it more tedious.",0.206,medial,2,0.4404,positive,other,False,False,False
+23,games,41,around,approximator,"Jesus, almost ten years now (stopped around when Plains of Eidolon was introduced) and I am *astounded* at how good the game has continued to become at the low, low price of **free**.",0.202,medial,1,0.5994,positive,other,False,True,False
+24,games,40,could,authorial-doubt,Would've been very interesting to see what the GTA devs could do with a cold war stealth spy game.,0.582,medial,2,-0.2975,negative,auxiliary_VP,False,False,False
+25,games,669,i think,shield,"I think Sony is the perfect example of this -- since I was subscribed to PS+ in 2019, the price of getting a simiilar level of service has basically *tripled* here in Canada.",0.029,initial,2,0.5719,positive,other,False,True,False
+25,games,669,i think,shield,"Gamers are older than they used to be (almost 40 on average I think whereas it used to be a kids' pursuit) and people in this age range, they have money to spend but they have full-time jobs, they hav",0.281,medial,2,0.0,neutral,other,False,True,False
+25,games,669,about,approximator,I read some interesting stuff from a market analyst about a year ago that changed my view of how the industry is working right now.,0.397,medial,1,0.4019,positive,determiner_NP,False,True,False
+25,games,669,about,approximator,"He talked about how the gaming market has been growing for decades, but COVID changed it completely for a bunch of reasons, the biggest one being that it is now a ""mature"" market whereas it has never ",0.047,initial,1,0.6187,positive,other,False,False,True
+25,games,669,about,approximator,"I have more money than I ever have, I can buy any video game I want without thinking twice about it, but my limiting factor is time and if I'm spending X hours playing a game by Company Alpha, that's ",0.358,medial,1,0.3291,positive,pronoun_subject,False,True,False
+25,games,669,around,approximator,"And most importantly, you have this big new class of people who have played games and shown you the most they will spend and the most they will engage, and you can't really get back to that again beca",0.975,final,1,0.7688,positive,none,False,False,False
+25,games,669,could,authorial-doubt,It used to be that game companies could bank on pulling in new people who just hadn't played video games before.,0.312,medial,2,-0.2584,negative,other,False,False,False
+25,games,669,could,authorial-doubt,People who turned to gaming as a last resort could go back to their regular activities and people who are hardcore gamers still wanted to do other stuff they'd been missing out on.,0.272,medial,2,-0.296,negative,other,False,False,False
+25,games,669,i feel,emotional-shield,"And just personally, I feel like the biggest thing these companies are fighting over is time.",0.29,medial,3,0.0,neutral,other,False,True,False
+25,games,669,imo,emotional-shield,"This was responsible for the enormous success of the Nintendo DS and the Wii, for example -- imo those two systems specifically are responsible for a huge surge in new gamers, and specifically female ",0.454,medial,3,0.8718,positive,determiner_NP,False,False,False
+26,games,268,sort of,approximator,Xbox has been doing this sort of thing for a very long time.,0.417,medial,1,0.0,neutral,verb_form,False,False,False
+26,games,268,around,approximator,"From 2014: https://kotaku.com/how-a-small-game-studio-almost-made-it-big-1696997142
+
+>Darkside was in the very early stages of development when E3 came around in June of last year, and some at the stu",0.561,medial,1,0.0,neutral,other,False,False,False
+26,games,268,perhaps,plausibility,"Perhaps most frustratingly for people at the studio, Microsoft wouldn’t tell anyone that Darkside was developing the game.",0.0,initial,1,-0.5095,negative,other,False,False,False
+27,games,45,maybe,plausibility,Highly likely they left enough people to work on patches and maybe a potential dlc.,0.771,medial,1,0.0,neutral,determiner_NP,False,False,False
+28,games,106,i think,shield,Seems like player numbers and retention haven't been strong for what I think Sony/Bungie would expect given their reputation.,0.56,medial,2,-0.0521,negative,other,False,True,False
+28,games,106,kinda,approximator,Kinda what I thought.,0.048,initial,1,0.0,neutral,other,False,True,False
+28,games,106,sort of,approximator,"I mean if they felt the need to say this as some sort of reassurance, then reassurance from what?",0.515,medial,1,0.5729,positive,other,False,True,False
+29,games,39,imo,emotional-shield,"2 took a long time but IMO it's worth the wait, more streamlined and better QOL.",0.3,medial,3,0.7647,positive,pronoun_subject,False,False,False
+30,games,106,kinda,approximator,"While the game is finally in a decent state regarding PvP (Il Toro was finally tuned down), I still think the actual loot is kinda lackluster as it doesn't give you meaningful power if the rarity is h",0.607,medial,1,-0.2411,negative,other,False,True,False
+30,games,106,kind of,approximator,"I also understand that this kind of horizontal balancing can be good for the game in terms of casual playerbase, but seeing they don't really wanna engage in PvP, might as well make purple gear strong",0.122,initial,1,0.7641,positive,other,False,True,False
+30,games,106,might,authorial-doubt,"I also understand that this kind of horizontal balancing can be good for the game in terms of casual playerbase, but seeing they don't really wanna engage in PvP, might as well make purple gear strong",0.689,medial,2,0.7641,positive,other,False,True,False
+31,games,41,could,authorial-doubt,"But, it has a decompilation, so there could potentially be an unofficial one in the future, though no one is taking the opportunity to make one now.",0.257,medial,2,0.2263,positive,adverb,True,False,True
+32,games,21,kinda,approximator,I'm kinda confused.,0.211,medial,1,-0.2516,negative,verb_form,False,True,False
+33,games,74,could,authorial-doubt,(Maybe this could be an extra plotline?),0.3,medial,2,0.0,neutral,auxiliary_VP,False,False,False
+33,games,74,maybe,plausibility,(Maybe this could be an extra plotline?),0.025,initial,1,0.0,neutral,determiner_NP,False,False,False
+34,games,61,around,approximator,"AI will respond to guns laying around, lights on or off, you can throw empty magazines at light switches to turn them off.",0.27,medial,1,-0.2023,negative,none,False,False,False
+35,games,48,around,approximator,"Plus the DRM, bummer all around.",0.844,final,1,-0.3818,negative,none,False,False,False
+36,games,537,i think,shield,"I made a comparison between this and Assassin's Creed Shadows in another comment, so I'll just paste it here:
+
+People talk down on overly-scaled games, but I think scale can be a boon and Crimson Dese",0.717,medial,2,0.0,neutral,other,False,True,False
+36,games,537,kind of,approximator,"I made a comparison between this and Assassin's Creed Shadows in another comment, so I'll just paste it here:
+
+People talk down on overly-scaled games, but I think scale can be a boon and Crimson Dese",0.928,final,1,0.0,neutral,none,False,True,False
+36,games,537,might,authorial-doubt,"But, CD takes inspiration from Breath of the Wild and lets you explore it all anyway, and adds less unique stuff to fill in those nooks and crannies that *might* keep you wanting to look, or at the ve",0.562,medial,2,0.6808,positive,none,False,False,False
+36,games,537,could,authorial-doubt,"The more I play it, the more I can't help but boil the game down to ""Best exploration I've had in a videogame so far, bar maybe Breath of the Wild, but mid-everything-else""
+
+Last year there was this i",0.667,medial,2,0.8492,positive,none,False,True,False
+36,games,537,maybe,plausibility,"The more I play it, the more I can't help but boil the game down to ""Best exploration I've had in a videogame so far, bar maybe Breath of the Wild, but mid-everything-else""
+
+Last year there was this i",0.243,medial,1,0.8492,positive,other,False,True,False
+36,games,537,i feel,emotional-shield,"Actually I just found what I was thinking of: https://x.com/de5imulate/status/1947024682118488116
+
+I feel like Crimson Desert in a similarly realized vision of this, minus the AI nonsense, and that co",0.423,medial,3,0.2023,positive,other,True,True,False
+37,games,123,could,authorial-doubt,One step even further would be if games could compile shaders on first install (maybe having Steam or Epic or whatever doing it as a part of the download/install process).,0.246,medial,2,0.0,neutral,other,False,False,False
+37,games,123,maybe,plausibility,One step even further would be if games could compile shaders on first install (maybe having Steam or Epic or whatever doing it as a part of the download/install process).,0.48,medial,1,0.0,neutral,verb_form,False,False,False
+38,games,93,i think,shield,"So, you know, I think this is not us being the victim.""
+
+> (...) he previously told Insider Gaming that **the studio was also planning to use the names of people who had committed the alleged sabotage",0.068,initial,2,-0.5267,negative,determiner_NP,False,True,True
+39,games,38,sort of,approximator,"I could swear I saw and even played a demo for this exact same game but as a mad max sort of StS like, but all the exact same mechanics.",0.632,medial,1,-0.2238,negative,other,False,True,False
+39,games,38,could,authorial-doubt,"I could swear I saw and even played a demo for this exact same game but as a mad max sort of StS like, but all the exact same mechanics.",0.022,initial,2,-0.2238,negative,other,False,True,False
+40,games,100,around,approximator,It's just a very difficult task especially if you design your game to be a grindfest with an eye towards making players want to spend money to get around that grind which is what Nexon itself admits i,0.733,medial,1,-0.0754,negative,determiner_NP,False,True,False
+41,games,45,kind of,approximator,"Surely they'd have some kind of record of every transaction, even if it's just refilling the office fridge.",0.224,medial,1,0.4404,positive,other,False,False,False
+41,games,45,could,authorial-doubt,"I know that japanese companies have some slightly different cultural norms, but there's absolutely *no way* a functional company could lose track of that much money, right?",0.75,medial,2,-0.5499,negative,other,True,True,True
+42,games,43,about,approximator,"From my experience in the games industry, the major companies are pretty lax about older outdated devkits.",0.726,medial,1,0.5367,positive,other,False,True,False
+42,games,43,around,approximator,Most studios keep their kits around so that they can be used to see how old games and tooling ran when remastering games on new platforms.,0.21,medial,1,0.0,neutral,other,False,False,False
+43,games,158,i think,shield,I think the demo is still free.,0.065,initial,2,0.5106,positive,determiner_NP,False,True,False
+43,games,158,around,approximator,"As you play enemies attack the ""lane"" getting closer to the city, you can build barracks and upgrades in town to spawn better soldiers, build towers, but also improve your hero as you run around unloc",0.644,medial,1,0.85,positive,other,False,False,False
+44,games,25,maybe,plausibility,Maybe it's cos I'm almost exclusively an indie game player so it's not too demanding but I've actually been pleasantly surprised with the decks battery,0.0,initial,1,0.7804,positive,pronoun_subject,False,True,True
+45,games,47,kind of,approximator,At this point these kind of companies are too big to fail.,0.345,medial,1,-0.5423,negative,other,True,False,False
+46,games,129,about,approximator,"I'm lucky to be somewhere that actually cares about retaining people, but someone else in my position could easily be left high and dry once their specialty was no longer needed.",0.27,medial,1,0.4939,positive,verb_form,True,True,True
+46,games,129,could,authorial-doubt,"I'm lucky to be somewhere that actually cares about retaining people, but someone else in my position could easily be left high and dry once their specialty was no longer needed.",0.584,medial,2,0.4939,positive,adverb,True,True,True
+47,games,341,could,authorial-doubt,"Never thought I'd see the the day where we'd have people openly mocking the notion of works created through the effort of dozens to hundreds of humans being something worth preserving, *even if it can",0.791,medial,2,0.0516,positive,none,False,True,True
+48,games,131,about,approximator,"**Developer writes:**
+
+> Yesterday, March 27th 2026, with no forewarning, I was invited to a meeting and promptly told that, in an effort to 'make the company more effective' and 'save finances', as o",0.66,medial,1,0.6865,positive,none,True,True,True
+48,games,131,might,authorial-doubt,"**Developer writes:**
+
+> Yesterday, March 27th 2026, with no forewarning, I was invited to a meeting and promptly told that, in an effort to 'make the company more effective' and 'save finances', as o",0.925,final,2,0.6865,positive,none,True,True,True
+48,games,131,might,authorial-doubt,"It had, of course, crossed my mind many times, but I naively thought my work at WHS was valued enough that I might not be at immediate risk",0.784,medial,2,0.296,positive,other,False,True,True
+49,games,23,i think,shield,"There is an installation guide on the OpenGoal site, and I think a few of the devs may have even made installation videos.",0.467,medial,2,0.0,neutral,determiner_NP,False,True,False
+49,games,23,may,authorial-doubt,"There is an installation guide on the OpenGoal site, and I think a few of the devs may have even made installation videos.",0.68,medial,2,0.0,neutral,auxiliary_VP,False,True,False
+50,games,59,about,approximator,"The lesson is that Night City doesn't, and never did, really care about you.",0.895,final,1,-0.43,negative,pronoun_subject,False,False,True
+50,games,59,around,approximator,"And even if they don't, it's better that they do, Rogue straight up tells you it's better you don't hang around the Afterlife after your 2-year coma, because that'd ruin the Legend.",0.586,medial,1,-0.3412,negative,determiner_NP,False,False,False
+51,games,145,around,approximator,And you can wander around forever trying to figure out how to progress somewhere because you missed a spot where you needed to be in either umbral or normal world to get through.,0.112,initial,1,0.1531,positive,other,False,False,False
+51,games,145,might,authorial-doubt,"If it was used sparingly, or if there was some variety in it, it might work.",0.855,final,2,0.0,neutral,other,False,False,False
+52,games,281,i think,shield,I think he really did a fantastic job keeping it going for as long as he did.,0.026,initial,2,0.5945,positive,pronoun_subject,False,True,False
+52,games,281,about,approximator,"Japanese game devs can sometimes remain extremely cagey about their involvement in specific games even 35 years removed from their work, for example, and until very recently videogame collection clubs",0.16,initial,1,0.0,neutral,determiner_NP,False,False,False
+52,games,281,probably,plausibility,"But I guarantee that for every video that Gaming Historian pulled off, he probably had a dozen ideas for compelling videos that got stalled out due to just not having enough access to primary sources.",0.375,medial,1,0.3919,positive,auxiliary_VP,False,True,True
+53,games,114,i feel,emotional-shield,I feel like Capcom gets away with it because they are incompetent in a lot of other ways which don't seem malicious in the way that a lot of other publishers are.,0.0,initial,3,-0.1531,negative,other,False,True,False
+54,games,123,i think,shield,I think that the proliferation of the early access model is at least partially to blame for this attitude towards games.,0.0,initial,2,-0.34,negative,determiner_NP,False,True,False
+54,games,123,maybe,plausibility,"Used to be you got maybe a snippet or two, maybe a demo of an ""early version"" of the game.",0.211,medial,1,0.0,neutral,determiner_NP,False,False,False
+54,games,123,maybe,plausibility,"Used to be you got maybe a snippet or two, maybe a demo of an ""early version"" of the game.",0.478,medial,1,0.0,neutral,determiner_NP,False,False,False
+55,games,63,maybe,plausibility,"Imo, part of this is because the overwhelming majority of people will play maybe a few objectively terrible games in their life.",0.586,medial,1,-0.1779,negative,determiner_NP,True,False,False
+55,games,63,imo,emotional-shield,"Imo, part of this is because the overwhelming majority of people will play maybe a few objectively terrible games in their life.",0.0,initial,3,-0.1779,negative,none,True,False,False
+56,games,45,i think,shield,"There's already very clear inspiration from III taken, but I think emulating the art style of III *too* closely would be an issue.",0.454,medial,2,0.5083,positive,verb_form,True,True,False
+57,games,17,i feel,emotional-shield,i feel like there should be a lot of sliding and jumping for a john woo game,0.0,initial,3,0.6808,positive,other,False,True,False
+58,games,99,i think,shield,I think there was no way to remake something like Final Fantasy 7 into one game without having insane development costs and impossible file size.,0.007,initial,2,0.3732,positive,other,True,True,True
+59,games,49,about,approximator,"The game wants you to use cover very much, its just not as arcadey about giving it to you on a platter like the Firaxis Xcom reboot was.",0.5,medial,1,0.5994,positive,verb_form,False,False,True
+59,games,49,around,approximator,"no, generally early game is built around using units with long riot shield like equipment as your lead in breach teams.",0.286,medial,1,-0.2732,negative,verb_form,True,False,True
+60,games,36,about,approximator,Fleet is probably about the same though.,0.525,medial,1,0.0,neutral,determiner_NP,False,False,False
+60,games,36,probably,plausibility,Fleet is probably about the same though.,0.3,medial,1,0.0,neutral,other,False,False,False
+61,games,78,could,authorial-doubt,"If I could offer feedback, though, why doesn't the Android version work on Android TV?",0.07,initial,2,0.0,neutral,other,False,True,False
+62,games,71,i think,shield,"I poked fun at him about the company going under, and he said something along the lines of ""the game is still alive, isn't it?""
+
+I think about that every time I hear about the game now.",0.697,medial,2,0.7096,positive,other,False,True,False
+62,games,71,about,approximator,"I poked fun at him about the company going under, and he said something along the lines of ""the game is still alive, isn't it?""
+
+I think about that every time I hear about the game now.",0.103,initial,1,0.7096,positive,determiner_NP,False,True,False
+62,games,71,about,approximator,"I poked fun at him about the company going under, and he said something along the lines of ""the game is still alive, isn't it?""
+
+I think about that every time I hear about the game now.",0.741,medial,1,0.7096,positive,determiner_NP,False,True,False
+62,games,71,about,approximator,"I poked fun at him about the company going under, and he said something along the lines of ""the game is still alive, isn't it?""
+
+I think about that every time I hear about the game now.",0.897,final,1,0.7096,positive,determiner_NP,False,True,False
+62,games,71,i feel,emotional-shield,I felt like a jerk then but I feel like a dumb jerk now.,0.5,medial,3,-0.6428,negative,other,True,True,False
+63,games,40,i think,shield,"I think it has already been confirmed that he's not working on Control Resonant, at least in any official capacity.",0.0,initial,2,0.0,neutral,pronoun_subject,False,True,True
+63,games,40,probably,plausibility,"He is working on Max Payne 1 & 2 remakes, and probably the next big Remedy game after these two.",0.479,medial,1,0.0,neutral,determiner_NP,False,False,False
+64,games,46,sorta,approximator,"You sorta skip context, the decision hasn't been made.",0.074,initial,1,0.0,neutral,other,False,False,False
+65,games,217,around,approximator,"The last time I tried Linux was around 2010 and back then I switched back to windows after a few days, but If I had to pick one OS today, I would choose a Linux Distribution without hesitation, especi",0.144,initial,1,0.3007,positive,other,False,True,False
+66,games,11,may,authorial-doubt,Is it releasing in early access or fully releasing in May?,0.931,final,2,0.0,neutral,none,False,False,False
+67,games,70,about,approximator,Ultimately there's very little to discuss about SKG until there's an actual tangible proposal to enact what it's asking for.,0.339,medial,1,0.0,neutral,other,False,False,False
+67,games,70,could,authorial-doubt,These threads are typically just shouting matches between people who have their own view of what it could eventually be from a very broad set of possibilities.,0.629,medial,2,0.0,neutral,adverb,False,False,False
+68,games,96,sort of,approximator,"This is sort of why I organically instituted a news embargo for myself in the sense that when a game is announced, unless it's got a solid release date, and it's close (under 3 months), I won't even b",0.035,initial,1,0.1531,positive,other,False,True,False
+68,games,96,might,authorial-doubt,"I will mentally register the game is being worked on, but I won't go reading any details, because A) it might change, B) it might get cancelled or C) it may be delayed so much I'll die of old age befo",0.473,medial,2,-0.8909,negative,other,False,True,False
+68,games,96,might,authorial-doubt,"I will mentally register the game is being worked on, but I won't go reading any details, because A) it might change, B) it might get cancelled or C) it may be delayed so much I'll die of old age befo",0.564,medial,2,-0.8909,negative,other,False,True,False
+68,games,96,may,authorial-doubt,"I will mentally register the game is being worked on, but I won't go reading any details, because A) it might change, B) it might get cancelled or C) it may be delayed so much I'll die of old age befo",0.695,medial,2,-0.8909,negative,auxiliary_VP,False,True,False
+69,games,37,maybe,plausibility,(Maybe I'm missing something so feel free to correct me).,0.053,initial,1,0.3353,positive,pronoun_subject,False,True,False
+70,games,97,i think,shield,"I think the game speaks for itself when you actually play it, but when there are concerns (and valid ones at that) as to whether the plug will be pulled due to the game not being financially viable, i",0.0,initial,2,0.1779,positive,determiner_NP,False,True,True
+70,games,97,i think,shield,I think a free weekend or time-limited friend pass would be really good for the game to get some people to give it a try.,0.017,initial,2,0.8655,positive,determiner_NP,False,True,False
+71,games,81,could,authorial-doubt,It's also most likely a pareto distribution where they could cover 95% of games/cards with 35% of the permutations.,0.487,medial,2,0.0,neutral,other,False,False,False
+72,games,45,imo,emotional-shield,"It will make reliable combos and synergies harder, but add to the variety of both deckbuilding and gameplay imo",0.991,final,3,0.0,neutral,none,False,False,False
+73,games,61,i think,shield,"For the record, I think she's stellar.",0.447,medial,2,0.0,neutral,pronoun_subject,False,True,False
+73,games,61,kinda,approximator,"It's just kinda funny playing a game and being like, ""Oh, yup, there's Erica."" Kinda the same with Noshir Dalal, though he's great too.",0.081,initial,1,0.8667,positive,other,False,False,False
+73,games,61,kinda,approximator,"It's just kinda funny playing a game and being like, ""Oh, yup, there's Erica."" Kinda the same with Noshir Dalal, though he's great too.",0.593,medial,1,0.8667,positive,other,False,False,False
+74,games,260,about,approximator,It probably took me until about day 8 or 9 to wrap my head around it.,0.565,medial,1,0.0,neutral,other,False,True,False
+74,games,260,around,approximator,It's a quality production through and through.,0.043,initial,1,0.0,neutral,none,False,False,False
+74,games,260,probably,plausibility,It probably took me until about day 8 or 9 to wrap my head around it.,0.232,medial,1,0.0,neutral,other,False,True,False
+75,games,45,probably,plausibility,Considering they want to make the series annually they probably will port these games just like MGS.,0.55,medial,1,0.4215,positive,other,False,False,False
+76,games,36,probably,plausibility,"Looks pretty good to start out, I'll probably check it out sooner or later before I eventually go back.",0.359,medial,1,0.7269,positive,other,False,True,False
+77,games,85,about,approximator,"they're so passionate about games in general, not just the game they personally work on.",0.25,medial,1,0.5709,positive,other,False,False,True
+77,games,85,could,authorial-doubt,it really shows in how they handle warframe and i wish i could feel that level of love for games shine through from every dev team out there.,0.404,medial,2,0.7845,positive,other,False,True,False
+78,games,24,i believe,shield,I believe it.,0.0,initial,2,0.0,neutral,pronoun_subject,False,True,False
+78,games,24,could,authorial-doubt,"With Infinite you could really tell that there were some good developers behind a project that was being derailed by ""leaders"".",0.142,initial,2,0.128,positive,adverb,False,False,False
+79,games,35,kind of,approximator,"Anytime you ask what the actual plan is you kind of get some form of ""That is on them to figure out!"" and like that isn't really the answer I expect out of a movement.",0.263,medial,1,0.4199,positive,other,False,True,False
+80,games,63,i think,shield,"yeah that cutscene belonged in the middle of the DLC, I personally think it should have played automatically once Miquella's rune shattered
+
+It was just redundant and underwhelming to have it as the l",0.813,final,2,0.5423,positive,none,False,True,False
+81,games,132,maybe,plausibility,"Maybe it's just me, or even the subreddits I browse, but I feel like it should be the exact opposite.",0.01,initial,1,0.5023,positive,pronoun_subject,False,True,False
+81,games,132,maybe,plausibility,"Maybe the more ""pick up and play"" nature of PvP games encourages those whom only have time for shorter play sessions.",0.009,initial,1,0.7717,positive,determiner_NP,False,False,False
+81,games,132,i feel,emotional-shield,"Maybe it's just me, or even the subreddits I browse, but I feel like it should be the exact opposite.",0.574,medial,3,0.5023,positive,other,False,True,False
+82,games,170,i believe,shield,"yeah, hence I believe the rumors of no more new mechwarrior stuff.",0.182,initial,2,0.0,neutral,determiner_NP,True,True,True
+82,games,170,maybe,plausibility,"And that means that anything beyond that is no go, with maybe hiring a new cheaper designer for come Celestial series of mechs that is supposed to look alien and weird because it comes from the woobie",0.188,initial,1,-0.4404,negative,verb_form,True,False,True
+83,games,118,i think,shield,"Like, I've willingly played the game for 70ish hours, but I think I might hate it?",0.707,medial,2,-0.5574,negative,pronoun_subject,False,True,False
+83,games,118,about,approximator,"The things it does well, it does really well, but in the moments where the charm of the exploration wears off, like in some of the truly awful bossfights later in the game, or, well, any time I have t",0.664,medial,1,0.9169,positive,none,True,True,False
+83,games,118,about,approximator,"There are so many bad design decisions (shoutout in particular to unlimited inventory healing, the worst healing system a game can possibly have), but something about the core exploration is compellin",0.765,medial,1,-0.3796,negative,determiner_NP,False,False,False
+83,games,118,might,authorial-doubt,"Like, I've willingly played the game for 70ish hours, but I think I might hate it?",0.829,final,2,-0.5574,negative,other,False,True,False
+83,games,118,possibly,plausibility,"There are so many bad design decisions (shoutout in particular to unlimited inventory healing, the worst healing system a game can possibly have), but something about the core exploration is compellin",0.624,medial,1,-0.3796,negative,auxiliary_VP,False,False,False
+84,games,151,i think,shield,I think you (and Jeff) are spot on.,0.0,initial,2,0.0,neutral,pronoun_subject,False,True,False
+85,games,36,sort of,approximator,"Seems like some sort of ""miquella ending"" that got cut in order to make way for the DLC which sort of revolves around miquella.",0.126,initial,1,0.1027,positive,other,False,False,False
+85,games,36,sort of,approximator,"Seems like some sort of ""miquella ending"" that got cut in order to make way for the DLC which sort of revolves around miquella.",0.74,medial,1,0.1027,positive,other,False,False,False
+85,games,36,around,approximator,"Seems like some sort of ""miquella ending"" that got cut in order to make way for the DLC which sort of revolves around miquella.",0.874,final,1,0.1027,positive,other,False,False,False
+86,games,31,around,approximator,"Looks good only thing that bothered me was that the hammer felt like it barely had any weight in its attacks, it should knock enemies around more than the lighter weapons.",0.784,medial,1,-0.7096,negative,other,False,True,False
+87,games,34,i think,shield,"i think this is good because it will also keep the ""my computer run everything fine at 60fps 4k with a 2050 ti but not this game"" crowd that somehow always appears in check",0.0,initial,2,0.3291,positive,determiner_NP,False,True,True
+88,games,41,around,approximator,High fives all around!,0.682,medial,1,0.0,neutral,none,False,False,False
+89,games,81,i think,shield,I think the community building aspect of State of Decay helps a lot which is why I am still looking forward to Project Zomboid eventually getting NPCs.,0.0,initial,2,-0.0258,neutral,determiner_NP,False,True,False
+90,games,22,around,approximator,It still averages around one million concurrent players.,0.321,medial,1,0.0,neutral,other,False,False,False
+91,games,38,i guess,shield,"I guess if you want to spend your entire time with a game you paid for watching a slideshow just to get at the devs you could do that, but I doubt enough will to bias the results.",0.0,initial,2,-0.5719,negative,other,False,True,False
+91,games,38,could,authorial-doubt,"I guess if you want to spend your entire time with a game you paid for watching a slideshow just to get at the devs you could do that, but I doubt enough will to bias the results.",0.67,medial,2,-0.5719,negative,auxiliary_VP,False,True,False
+92,games,114,i feel,emotional-shield,I feel like Capcom gets away with it because they are incompetent in a lot of other ways which don't seem malicious in the way that a lot of other publishers are.,0.0,initial,3,-0.1531,negative,other,False,True,False
+93,games,152,i think,shield,I think you're mixing up game updates and driver updates.,0.0,initial,2,0.0,neutral,pronoun_subject,False,True,False
+94,games,65,i believe,shield,"No paid DLC content planned, but instead will come in the form of free content updates:
+
+*“While it’s good when expansion packs lead to more sales, I believe there are also games that generate revenue",0.544,medial,2,0.8271,positive,other,True,True,True
+95,games,264,about,approximator,"Everything he told me about working in the game industry is completely and utterly miserable, his team spent months building and implementing features only to find out months earlier that that feature",0.107,initial,1,-0.5799,negative,verb_form,False,True,False
+95,games,264,around,approximator,"Apparently they got it mostly working, and the lead basically turned around and suddenly decided instead a stylized png map would be better.",0.5,medial,1,0.4404,positive,other,False,False,False
+95,games,264,could,authorial-doubt,"A funny story he told me is a lead wanted it when you opened your map wanted the map to be the entire gameworld, such that if you wanted you could zoom into your characther.",0.821,final,2,0.4404,positive,other,False,True,False
+96,games,46,sorta,approximator,"You sorta skip context, the decision hasn't been made.",0.074,initial,1,0.0,neutral,other,False,False,False
+97,games,87,around,approximator,"Tracer is a light, fast girl that’s going to bounce around and nail you from any angle.",0.609,medial,1,0.0,neutral,other,False,False,False
+98,games,66,sorta,approximator,It’s still sorta baffling to me that they have an amazing character creator in BDO and don’t use that tech for this game.,0.091,initial,1,0.5859,positive,verb_form,False,True,False
+99,games,48,about,approximator,"You can make the best of anything and if nobody knows about it, you will never get a customer.",0.574,medial,1,0.6369,positive,pronoun_subject,False,False,True
+99,games,48,about,approximator,All it may take is one youtuber or streamer to talk about your game and its off to the races but HOPING for them  is never a business plan.,0.374,medial,1,0.7003,positive,determiner_NP,False,False,True
+99,games,48,may,authorial-doubt,All it may take is one youtuber or streamer to talk about your game and its off to the races but HOPING for them  is never a business plan.,0.05,initial,2,0.7003,positive,other,False,False,True
+100,news,47,i suppose,shield,"Well, better than killing some more kids or paramedics, I suppose.",0.848,final,2,-0.1027,negative,none,False,True,False
+101,news,11,might,authorial-doubt,he might want to out do him,0.111,initial,2,0.0772,positive,other,False,False,False
+102,news,19,probably,plausibility,I mean they have probably changed their response to all types of situations in the wake of Huw Edwards,0.167,initial,1,0.0,neutral,verb_form,False,True,False
+103,news,49,could,authorial-doubt,If that happens this war could be far more disastrous than anyone could have imagined for the US.,0.258,medial,2,-0.8695,negative,auxiliary_VP,False,False,False
+103,news,49,could,authorial-doubt,If that happens this war could be far more disastrous than anyone could have imagined for the US.,0.68,medial,2,-0.8695,negative,auxiliary_VP,False,False,False
+104,news,16,might,authorial-doubt,This might be new to NBC but it was well known before the Trumpers started slashing.,0.06,initial,2,0.0,neutral,auxiliary_VP,False,False,False
+105,news,68,around,approximator,But now….just a coincidence that areas around the Pakistani embassy in Iran are getting attacked by Israel.,0.364,medial,1,-0.6124,negative,determiner_NP,False,False,False
+106,news,24,around,approximator,"There is a reason this is a test flight around the moon, and not landing on it.",0.506,medial,1,0.0,neutral,determiner_NP,False,False,True
+107,news,79,could,authorial-doubt,"Republicans killed it, so Trump could pick Neil Gorsuch.",0.571,medial,2,-0.6705,negative,other,False,False,False
+107,news,79,maybe,plausibility,"Merrick Garland was picked because the turtle taunted Obama when the senate took away his right to pick a judge by saying, ""Maybe Obama would pick Merrick Garland, but that's not going to happen,"" and",0.554,medial,1,0.0,neutral,other,False,False,True
+108,news,34,could,authorial-doubt,I read the WSJ citing an Israeli sources that admitted they can't destroy Iran's military but I could never find a link to confirm that.,0.706,medial,2,0.2789,positive,other,False,True,True
+108,news,34,probably,plausibility,"Probably, previously the claim was 90%, 75%, or 70%.",0.0,initial,1,0.0,neutral,none,False,False,False
+109,news,16,around,approximator,Why bases just have them walk around Tehran checking papers everyone there has an accent right?,0.316,medial,1,0.0,neutral,other,False,False,False
+110,news,32,could,authorial-doubt,"Come on dude, you could at least try sounding intelligent instead of summing percentages incorrectly.",0.178,initial,2,0.4588,positive,other,False,False,False
+111,news,148,probably,plausibility,Probably just a coincidence.,0.179,initial,1,0.0,neutral,other,False,False,False
+111,news,148,possibly,plausibility,"They gon'
+
+Edit2: The reason I bring it up is because: If the world's richest people show obvious signs they've amassed their net worth from dubious or possibly illegal means, lawlessness is now the n",0.775,medial,1,-0.2023,negative,other,False,True,False
+112,news,40,i think,shield,"I think it was first Rolling Stone that wrote about it YEARS ago, the bodies showing up.",0.0,initial,2,0.0,neutral,pronoun_subject,False,True,False
+112,news,40,about,approximator,"I think it was first Rolling Stone that wrote about it YEARS ago, the bodies showing up.",0.523,medial,1,0.0,neutral,pronoun_subject,False,True,False
+113,news,66,could,authorial-doubt,"Even if they couldn’t have gone during the initial evacuation of the babies, surely at some point in the ensuing two years Egypt could have facilitated their parents joining them.",0.721,medial,2,0.4404,positive,auxiliary_VP,False,False,False
+114,news,101,i guess,shield,"i guess it really means that they can't continue to exist without betraying their nonprofit principles, which is depressing",0.033,initial,2,0.0644,positive,pronoun_subject,False,True,False
+115,news,33,about,approximator,Kristi Noem could not possible care less about your husband.,0.683,medial,1,-0.3875,negative,determiner_NP,False,False,True
+115,news,33,could,authorial-doubt,Kristi Noem could not possible care less about your husband.,0.2,medial,2,-0.3875,negative,other,False,False,True
+115,news,33,probably,plausibility,His hardships are a matter of utter indifference to her; probably the only person who cares even less is Trump.,0.514,medial,1,0.3832,positive,determiner_NP,False,False,False
+115,news,33,maybe,plausibility,And maybe Vance.,0.25,medial,1,0.0,neutral,other,False,False,False
+116,news,31,could,authorial-doubt,It's Massachusetts so obviously they offered him a couple of donuts and he had to drop the sword so he could hold said donuts.,0.817,final,2,-0.2732,negative,other,False,False,False
+117,news,102,could,authorial-doubt,"...Like a Republican choose your own lack of personal responsibility salad, because there's no way god king Trump could have done wrong, ""it can only good happen"" as the gospel says.",0.654,medial,2,-0.4614,negative,auxiliary_VP,True,False,True
+118,news,12,about,approximator,Oh THAT may be what got the Quebecois so steamed about it.,0.845,final,1,0.0,neutral,pronoun_subject,False,False,False
+118,news,12,may,authorial-doubt,Oh THAT may be what got the Quebecois so steamed about it.,0.138,initial,2,0.0,neutral,auxiliary_VP,False,False,False
+119,news,34,maybe,plausibility,maybe don't push it more?,0.0,initial,1,0.0,neutral,other,False,False,False
+120,news,15,about,approximator,"If it’s ""water is wet"" obvious, maybe that’s the part we should be worried about.",0.926,final,1,-0.296,negative,none,False,False,False
+120,news,15,maybe,plausibility,"If it’s ""water is wet"" obvious, maybe that’s the part we should be worried about.",0.395,medial,1,-0.296,negative,determiner_NP,False,False,False
+121,news,55,about,approximator,"Some clarification about the ruling,
+
+> This decision applies only to talk therapy, not forms of ""conversion therapy"" that involve physical interventions (which are really abuse).",0.106,initial,1,-0.6697,negative,determiner_NP,False,False,True
+121,news,55,kind of,approximator,"Actually, it does not invalidate anything—it just holds that this kind of law is subject to strict scrutiny.",0.611,medial,1,0.0,neutral,other,False,False,True
+122,news,22,sorta,approximator,They just sorta didn’t and no one going to be held accountable this administration.,0.145,initial,1,-0.235,negative,other,True,False,True
+123,news,34,maybe,plausibility,maybe don't push it more?,0.0,initial,1,0.0,neutral,other,False,False,False
+124,news,57,probably,plausibility,He's probably going away for life.,0.147,initial,1,0.0,neutral,verb_form,False,False,False
+125,news,188,about,approximator,Sometimes I feel like I can't do anything to help these kids to thrive due to just about everything in our current situation.,0.704,medial,1,0.6369,positive,verb_form,False,True,False
+125,news,188,could,authorial-doubt,"It was so the largest employers of the 15-20 years old demographic such as Coles, Woolies, and the fast food and retail industry could continue to exploit the labour force.",0.75,medial,2,-0.1027,negative,other,False,False,False
+125,news,188,i feel,emotional-shield,Sometimes I feel like I can't do anything to help these kids to thrive due to just about everything in our current situation.,0.12,initial,3,0.6369,positive,other,False,True,False
+126,news,22,may,authorial-doubt,They may just be suspended pending investigation.,0.102,initial,2,-0.4767,negative,other,False,False,False
+127,news,54,i think,shield,The only thing I think they’d accept would be for them to remove the helmet in a vacuum and even then they’d probably think “man how’d they fake this?”,0.099,initial,2,-0.128,negative,pronoun_subject,False,True,False
+127,news,54,could,authorial-doubt,You could literally put them in a spacesuit and put them in outer space and they’d claim the helmet has a VR screen or something.,0.031,initial,2,0.0,neutral,adverb,False,False,False
+127,news,54,probably,plausibility,The only thing I think they’d accept would be for them to remove the helmet in a vacuum and even then they’d probably think “man how’d they fake this?”,0.722,medial,1,-0.128,negative,other,False,True,False
+128,news,57,probably,plausibility,He's probably going away for life.,0.147,initial,1,0.0,neutral,verb_form,False,False,False
+129,news,1226,about,approximator,"In 2023, he was found legally liable for the rape of E.",-0.018,initial,1,-0.6486,negative,none,False,False,False
+129,news,1226,may,authorial-doubt,"In August 2023, Lazzaro was sentenced to 21 years in prison for these offenses.",0.215,medial,2,-0.7096,negative,none,False,False,False
+130,news,11,about,approximator,Trump and hegseth kind of forgot about the Iranian air defense.,0.524,medial,1,0.128,positive,determiner_NP,False,False,False
+130,news,11,kind of,approximator,Trump and hegseth kind of forgot about the Iranian air defense.,0.286,medial,1,0.128,positive,other,False,False,False
+131,news,64,maybe,plausibility,I'm mixed race so I've signed up to be a donor to maybe help some half white half Asians like me.,0.515,medial,1,0.6369,positive,other,False,True,False
+132,news,21,could,authorial-doubt,"*historic male relationship dating back more than 10 years.*
+
+
+This could sound like an age difference issue...?",0.607,medial,2,0.3612,positive,other,True,False,False
+132,news,21,could,authorial-doubt,What else could be?,0.526,medial,2,0.0,neutral,auxiliary_VP,False,False,False
+133,news,69,could,authorial-doubt,"At least when I was 18 and this happened, I could get a job in fast food and figure things out.",0.484,medial,2,0.0,neutral,other,False,True,False
+134,news,20,maybe,plausibility,"this reads a lot like sex trafficking, but maybe I don't understand that legal definition well enough to say so.",0.384,medial,1,0.4301,positive,pronoun_subject,False,True,False
+135,news,39,i feel,emotional-shield,I feel safer already.,0.0,initial,3,0.4215,positive,other,False,True,False
+136,news,108,could,authorial-doubt,Old at home workout tapes depending on who the lead was could get a bit out there.,0.683,medial,2,0.0,neutral,other,False,False,False
+137,news,414,about,approximator,"However, the last Administration deliberately abdicated its duty to lead Federal Law Enforcement in ensuring rules, regulations, standards, LAWS, were actually enforced against Trump and his co-conspi",0.563,medial,1,0.2732,positive,none,False,False,False
+137,news,414,about,approximator,So now the criminals have the Executive Branch and the relatively unlimited power of Federal Law Enforcement and the US Military - which they have no scruples about weaponizing against their perceived,0.761,medial,1,-0.7322,negative,verb_form,True,False,True
+137,news,414,could,authorial-doubt,This all could have been prevented.,0.829,final,2,0.0258,neutral,auxiliary_VP,False,False,False
+137,news,414,could,authorial-doubt,"And now we need to fight not only the MAGA criminals in power, but we also need to drive out the corrupt and complicit bastards in the Democratic party who not only failed to stop this, but continue t",0.061,initial,2,-0.6539,negative,none,True,False,True
+138,news,90,possibly,plausibility,"Correct, he was using a curtain rod as a cane, got lost and either on accident or possibly asking for directions, ended up on someone’s front porch who called the police.",0.482,medial,1,-0.6597,negative,verb_form,False,False,False
+139,news,96,about,approximator,Depends on where that man is living and who calls him up for service.,0.0,initial,1,0.0,neutral,none,False,False,False
+139,news,96,might,authorial-doubt,Though it might or might not affect his citizenship in ways i'm not knowledgeable enough about.,0.168,initial,2,0.0,neutral,other,False,True,True
+139,news,96,might,authorial-doubt,Though it might or might not affect his citizenship in ways i'm not knowledgeable enough about.,0.263,medial,2,0.0,neutral,other,False,True,True
+140,news,11,around,approximator,Gucci Mane was pretty popular around 15 years ago or so.,0.536,medial,1,0.7184,positive,other,False,False,False
+141,news,87,possibly,plausibility,I am taking these medications to help stabilize my weight and possibly even gain.,0.79,medial,1,0.7269,positive,other,False,True,False
+141,news,87,i feel,emotional-shield,It got me off the cycle of bingeing and restricting and I feel like I’m free for the first time in decades.,0.523,medial,3,0.4939,positive,other,False,True,False
+142,news,60,could,authorial-doubt,> You could make me say anything you wanted me to say as long as you stop torturing my child.,0.065,initial,2,-0.7351,negative,other,False,True,False
+143,news,41,around,approximator,It's like a rally around the flag effect but for racism.,0.321,medial,1,-0.7096,negative,determiner_NP,False,False,False
+144,news,40,around,approximator,We didn't even get blue face masks to keep the dust out while we had to work around the labourers.,0.786,medial,1,0.0,neutral,determiner_NP,False,False,False
+145,news,65,could,authorial-doubt,"""The White House said money to pay TSA employees will come from the big tax cut bill Trump signed into law last year, which funneled billions of dollars in extra funds to DHS — money that has kept imm",0.755,medial,2,-0.34,negative,none,False,False,False
+146,news,20,i feel,emotional-shield,I feel a little guilty that my first thought was.,0.0,initial,3,-0.3626,negative,determiner_NP,False,True,False
+147,news,16,i think,shield,I think they use everything.,0.0,initial,2,0.0,neutral,pronoun_subject,False,True,False
+148,news,87,may,authorial-doubt,"You may not recall, but in his first term Trump didn't understand the US Attorney General served the American people and not as his personal defense lawyer.",0.026,initial,2,0.1901,positive,other,False,False,True
+149,news,76,could,authorial-doubt,I could see it happening to a Marine just coming off a live fire exercise who failed to thoroughly check his bag before heading to the airport.,0.021,initial,2,-0.6908,negative,other,True,True,False
+150,news,31,kinda,approximator,"Well they had killed intelligence head before, doesn’t matter, IRGC is an institution kinda, and have lined up many successors.",0.677,medial,1,0.2263,positive,none,False,False,False
+151,news,23,about,approximator,Hegseth was quite explicit about no quarter.,0.614,medial,1,-0.3535,negative,other,True,False,True
+151,news,23,about,approximator,Maybe someone should have warned him about scenarios like this.,0.603,medial,1,0.1027,positive,other,False,False,False
+151,news,23,maybe,plausibility,Maybe someone should have warned him about scenarios like this.,0.016,initial,1,0.1027,positive,other,False,False,False
+152,news,29,maybe,plausibility,Maybe replace them with scholarships for abuse survivors.,0.0,initial,1,-0.6369,negative,other,False,False,False
+153,news,15,could,authorial-doubt,At no point could I predict the next word in this headline.,0.203,medial,2,-0.296,negative,pronoun_subject,True,True,True
+154,news,30,could,authorial-doubt,If they insisted on a photo of the target they could have found a different picture.,0.56,medial,2,0.0,neutral,auxiliary_VP,False,False,False
+155,news,24,probably,plausibility,"Probably says to Hegseth face that ground invasion with less than 200k troops, and without any allies is the dumbest idea he ever heard.",0.0,initial,1,-0.5106,negative,other,False,False,False
+156,news,18,probably,plausibility,She's probably also getting pushback from her own side as well because of the potential war refugee issue.,0.057,initial,1,-0.4215,negative,other,True,False,False
+157,news,28,maybe,plausibility,Maybe they can start a class action lawsuit together with Qatar.,0.0,initial,1,-0.2263,negative,pronoun_subject,False,False,False
+158,news,215,about,approximator,The New York Times prints an investigative article about the PR team Justin Baldoni hired and the campaign they launched to smear Blake Lively.,0.364,medial,1,0.2263,positive,determiner_NP,False,False,False
+158,news,215,could,authorial-doubt,"(This lawsuit was dismissed in its entirety by the judge.)
+
+At this point, the whole controversy feels like one big fat mess that could easily be resolved by California CRD concluding its investigatio",0.536,medial,2,0.296,positive,adverb,False,False,False
+158,news,215,may,authorial-doubt,"(This lawsuit was dismissed in its entirety by the judge.)
+
+At this point, the whole controversy feels like one big fat mess that could easily be resolved by California CRD concluding its investigatio",0.984,final,2,0.296,positive,none,False,False,False
+159,news,54,i think,shield,The only thing I think they’d accept would be for them to remove the helmet in a vacuum and even then they’d probably think “man how’d they fake this?”,0.099,initial,2,-0.128,negative,pronoun_subject,False,True,False
+159,news,54,could,authorial-doubt,You could literally put them in a spacesuit and put them in outer space and they’d claim the helmet has a VR screen or something.,0.031,initial,2,0.0,neutral,adverb,False,False,False
+159,news,54,probably,plausibility,The only thing I think they’d accept would be for them to remove the helmet in a vacuum and even then they’d probably think “man how’d they fake this?”,0.722,medial,1,-0.128,negative,other,False,True,False
+160,news,122,could,authorial-doubt,That could very well be a me problem but I want to work and have taken the one current offer I have for an awful job to have done money coming in and I hope one of the jobs that won’t kill me calls ba,0.023,initial,2,-0.8128,negative,other,True,True,False
+160,news,122,maybe,plausibility,"I have submitted over 400 applications, and maybe have gotten 30 interviews (not counting 2nd and 3rd interviews) within those.",0.346,medial,1,0.0,neutral,auxiliary_VP,False,True,True
+161,news,80,about,approximator,"It's astounding how many ""grass roots"" efforts can be traced back to neocon think tanks or the Koch brothers or Bill Gates trying to dismantle public education and shove charter schools down people's ",0.698,medial,1,0.4215,positive,none,False,False,False
+161,news,80,kind of,approximator,"Yeah so I shamelessly cheerlead for a podcast called Citations Needed because it covers this kind of stuff all the time, namely ""follow the money"" type stuff.",0.589,medial,1,0.3581,positive,other,False,True,False
+162,news,18,probably,plausibility,Most of its members have probably had one of the brain variety anyway.,0.357,medial,1,0.0,neutral,auxiliary_VP,False,False,False
+163,news,34,could,authorial-doubt,I read the WSJ citing an Israeli sources that admitted they can't destroy Iran's military but I could never find a link to confirm that.,0.706,medial,2,0.2789,positive,other,False,True,True
+163,news,34,probably,plausibility,"Probably, previously the claim was 90%, 75%, or 70%.",0.0,initial,1,0.0,neutral,none,False,False,False
+164,news,65,around,approximator,"Only if you're from one of the fancy places around here, most of us would just use a brick, a sock full of pennies or just drop them off in central Lynn or Lawrence after dark.",0.25,medial,1,-0.2732,negative,other,False,False,False
+165,news,10,might,authorial-doubt,"Holy shit, they might be flying off WEDNESDAY.",0.348,medial,2,-0.5574,negative,auxiliary_VP,False,False,False
+166,news,82,probably,plausibility,That's probably more accurate.,0.233,medial,1,0.0,neutral,other,False,False,False
+167,news,19,might,authorial-doubt,Depending on the midterms he might get two by the end of the year if Alito or Thomas retire.,0.315,medial,2,0.0,neutral,other,False,False,False
+168,news,56,about,approximator,"It's not about the payment, it's about the request.",0.176,initial,1,0.0,neutral,determiner_NP,False,False,True
+168,news,56,about,approximator,"It's not about the payment, it's about the request.",0.647,medial,1,0.0,neutral,determiner_NP,False,False,True
+168,news,56,maybe,plausibility,"If enough of us, all over the world, finally start insisting the Americans actually start paying for the damage they caused, maybe they'll start learning not to be such criminal bastards.",0.668,medial,1,-0.891,negative,pronoun_subject,False,False,True
+169,news,81,i think,shield,"I think a lot of people thought it was just about kicking young, able bodied basement dwellers off Medicaid.",0.0,initial,2,-0.0772,negative,determiner_NP,False,True,False
+169,news,81,about,approximator,"I think a lot of people thought it was just about kicking young, able bodied basement dwellers off Medicaid.",0.407,medial,1,-0.0772,negative,verb_form,False,True,False
+170,news,83,might,authorial-doubt,Being there at unloading times and to sort things definitely helps to also get your own load of things you might especially need as well.,0.796,medial,2,0.7693,positive,adverb,False,False,False
+171,news,100,probably,plausibility,Though Polis is probably still going to commute or pardon her because he's a goddamn idiot.,0.198,initial,1,-0.6249,negative,other,True,False,False
+172,news,33,about,approximator,“Ministry is no longer financially sustainable” is such a bleak way to say “we ran out of money while feeding hungry people.” Local mutual aid groups are probably about to get absolutely slammed.,0.836,final,1,-0.296,negative,other,True,False,True
+172,news,33,probably,plausibility,“Ministry is no longer financially sustainable” is such a bleak way to say “we ran out of money while feeding hungry people.” Local mutual aid groups are probably about to get absolutely slammed.,0.79,medial,1,-0.296,negative,other,True,False,True
+173,news,11,maybe,plausibility,Maybe the four downed aircraft?,0.0,initial,1,0.0,neutral,determiner_NP,False,False,False
+174,news,91,i think,shield,I think there's already been limits on British intelligence sharing with the US.,0.013,initial,2,0.7096,positive,other,False,True,False
+174,news,91,probably,plausibility,"And there is probably selective intelligence sharing, especially related to launch sites attacking their allies in the region, but genuinely not sure if they'd go beyond that.",0.08,initial,1,-0.1263,negative,other,False,False,True
+175,news,36,could,authorial-doubt,Makes me wonder if they were doing it to assure they got the warehouses and that they wouldn't be outbid- or if they assumed they could silver the palms of the people they were buying from.,0.688,medial,2,0.34,positive,other,False,True,False
+176,news,95,around,approximator,"Cuba sends doctors all around the world to help during catastrophes, they have some of the best doctors in the world.",0.214,medial,1,0.7845,positive,determiner_NP,False,False,False
+177,news,79,could,authorial-doubt,"Republicans killed it, so Trump could pick Neil Gorsuch.",0.571,medial,2,-0.6705,negative,other,False,False,False
+177,news,79,maybe,plausibility,"Merrick Garland was picked because the turtle taunted Obama when the senate took away his right to pick a judge by saying, ""Maybe Obama would pick Merrick Garland, but that's not going to happen,"" and",0.554,medial,1,0.0,neutral,other,False,False,True
+178,news,10,probably,plausibility,"*""Why are they trying to erase America's history?""*
+
+-Republicans probably",0.892,final,1,0.0,neutral,none,False,False,False
+179,news,47,might,authorial-doubt,"not explicitly allow therapists to encourage transitioning), it might be OK.",0.882,final,2,0.3887,positive,auxiliary_VP,False,False,True
+179,news,47,could,authorial-doubt,Kagan and Sotomayor noted in a concurrence that if they could draft the law to be viewpoint neutral (e.g.,0.562,medial,2,0.0,neutral,other,False,False,False
+180,news,46,kind of,approximator,"That said......everything is killing us, and it's kind of a shit time so.....I'm gonna eat my Greek yogurt.",0.467,medial,1,-0.8402,negative,determiner_NP,False,True,False
+181,news,263,might,authorial-doubt,One morning at an out of state sports competition another mom comes knocking at our hotel room door because her 2 year old might have an ear infection.,0.861,final,2,0.0,neutral,auxiliary_VP,False,False,False
+181,news,263,could,authorial-doubt,"Instead she suggests they hop in her car, make the 20 minute drive to cross back into the state she was licensed in and then she could look in the kids ears.",0.866,final,2,0.0,neutral,other,False,False,False
+182,news,57,probably,plausibility,He's probably going away for life.,0.147,initial,1,0.0,neutral,verb_form,False,False,False
+183,news,10,kind of,approximator,Give the bull some kind of bad-ass title like Auroch.,0.358,medial,1,0.3612,positive,other,False,False,False
+184,news,74,sort of,approximator,You've got to have some sort of support for yourself (and family if applicable) while you're doing it.,0.235,medial,1,0.3415,positive,other,False,False,False
+185,news,20,may,authorial-doubt,"The kids may not specifically remember, but this is absolutely going to be coded as trauma for them.",0.09,initial,2,-0.5719,negative,other,False,False,True
+186,news,43,i believe,shield,"""I believe on X the person purporting to be me is asking for crypto donations, so it's not even an April Fool joke.",0.009,initial,2,-0.1779,negative,other,False,True,True
+187,news,48,around,approximator,Unless his family is ok with it it’s pretty hard to be tweaked out or nodding off around family and not get caught.,0.713,medial,1,0.6124,positive,adverb,False,False,True
+188,news,12,around,approximator,Unfortunately trump will probably parade this guy around as a propaganda machine,0.625,medial,1,-0.5267,negative,other,False,False,False
+188,news,12,probably,plausibility,Unfortunately trump will probably parade this guy around as a propaganda machine,0.312,medial,1,-0.5267,negative,other,False,False,False
+189,news,43,probably,plausibility,"Speculating on limited info here of course, so probably wrong.",0.806,final,1,-0.6461,negative,other,True,False,False
+190,news,68,i guess,shield,I guess crime can pay quite well.,0.0,initial,2,-0.3626,negative,other,False,True,False
+191,news,255,i think,shield,I think it’s abundantly clear that America is working with Russia to help push Europe into authoritarianism.,0.037,initial,2,0.6486,positive,pronoun_subject,False,True,False
+191,news,255,i think,shield,I think more people need to pay attention to Yarvin.,0.096,initial,2,-0.1027,negative,other,False,True,False
+191,news,255,about,approximator,Yarvin has talked about helping Europe become authoritarian as a result of America abandoning them.,0.182,initial,1,-0.1027,negative,verb_form,False,False,False
+191,news,255,could,authorial-doubt,He says the chaos caused by American support retreating could open a window for far right politicians.,0.549,medial,2,-0.25,negative,other,False,False,False
+192,news,14,i think,shield,I think I see my dad.,0.0,initial,2,0.0,neutral,pronoun_subject,False,True,False
+193,news,24,probably,plausibility,"Probably says to Hegseth face that ground invasion with less than 200k troops, and without any allies is the dumbest idea he ever heard.",0.0,initial,1,-0.5106,negative,other,False,False,False
+194,news,29,around,approximator,"This is great news for those around that age who are already employed, but bad news for future kids around that age.",0.25,medial,1,-0.4939,negative,determiner_NP,False,False,False
+194,news,29,around,approximator,"This is great news for those around that age who are already employed, but bad news for future kids around that age.",0.862,final,1,-0.4939,negative,determiner_NP,False,False,False
+195,news,27,kind of,approximator,“NASA astronaut says his medical scare remains a mystery” is exactly the kind of headline you would see cut into the credit montage of a horror/disaster movie.,0.459,medial,1,-0.4019,negative,other,False,False,False
+196,news,10,probably,plausibility,"With this admin, they’ll probably be promoted.",0.543,medial,1,0.4215,positive,auxiliary_VP,False,False,False
+197,news,100,i think,shield,"The people that they sent them to kept them, because they said 'what a beautiful gun, I think I'll keep it', so I'm very upset with a certain group of people, and they're gonna pay a big price for tha",0.433,medial,2,0.0112,neutral,pronoun_subject,False,True,False
+197,news,100,could,authorial-doubt,"""We sent some guns, but the group that was to give -- which I said would happen to my people, I said it, I quoted it exactly -- We sent guns, a lot of guns, they were supposed to go to the people so t",0.862,final,2,0.0,neutral,none,False,True,False
+198,news,14,kinda,approximator,Kinda hard to enforce international law on the US government unless they let you.,0.0,initial,1,-0.0276,neutral,other,False,False,False
+199,news,80,about,approximator,"It's astounding how many ""grass roots"" efforts can be traced back to neocon think tanks or the Koch brothers or Bill Gates trying to dismantle public education and shove charter schools down people's ",0.698,medial,1,0.4215,positive,none,False,False,False
+199,news,80,kind of,approximator,"Yeah so I shamelessly cheerlead for a podcast called Citations Needed because it covers this kind of stuff all the time, namely ""follow the money"" type stuff.",0.589,medial,1,0.3581,positive,other,False,True,False
+200,politics,48,about,approximator,You forgot the part about him needing to not be alive when he's thrown in the cave.,0.241,medial,1,-0.2924,negative,other,False,False,True
+200,politics,48,could,authorial-doubt,"If he was thrown in the cave alive, he could easily live off of his fat reserves for weeks.",0.44,medial,2,0.6124,positive,adverb,False,False,False
+201,politics,111,around,approximator,"Death will insure most of the ancient codgers who voted for him and his party over the last three cycles will not be around to witness the decline, and rapid, perhaps irreversible “ungreatening” of Am",0.452,medial,1,-0.4588,negative,other,False,False,True
+201,politics,111,perhaps,plausibility,"Death will insure most of the ancient codgers who voted for him and his party over the last three cycles will not be around to witness the decline, and rapid, perhaps irreversible “ungreatening” of Am",0.614,medial,1,-0.4588,negative,other,False,False,True
+202,politics,16,could,authorial-doubt,Another looming crisis that could break at any moment.,0.519,medial,2,-0.6808,negative,other,False,False,False
+203,politics,187,could,authorial-doubt,"But because it was negotiated by Obama, Trump thought he could make a better deal, so he pulled us out of the original deal (in his first administration) without a new deal in place, and now we're all",0.284,medial,2,0.7783,positive,other,False,False,False
+204,politics,36,kind of,approximator,"In theory they aren’t bad, but when politicians can decide what kind of ids are even valid, then that can create a whole lot of issues.",0.474,medial,1,0.1027,positive,other,False,False,False
+205,politics,71,i guess,shield,If conservative parents don't have the income to pay for their own private leagues and liberal parents do I guess that would just be the market working as intended right?,0.635,medial,2,-0.1027,negative,determiner_NP,False,True,False
+205,politics,71,about,approximator,"Only a small percentage of students participate so it seems unfair the rest of us have to pay for it, With a bonus of not hearing conservatives whine about this one issue.",0.883,final,1,0.2135,positive,determiner_NP,True,False,True
+205,politics,71,maybe,plausibility,Maybe we should just remove all sports from schools?,0.0,initial,1,0.0,neutral,pronoun_subject,False,False,False
+206,politics,20,kind of,approximator,It's kind of crazy that it took war in Iran to get anyone in the GOP to ask this question.,0.056,initial,1,-0.7645,negative,other,False,False,False
+207,politics,20,probably,plausibility,Getting Christians whipped up into a frenzy only to get butchered is probably the most common crusade outcome tbh lol,0.59,medial,1,0.128,positive,determiner_NP,False,False,False
+208,politics,84,kind of,approximator,there are definitely MAGAts who believe this kind of filth.,0.797,medial,1,0.4019,positive,other,False,False,False
+209,politics,28,maybe,plausibility,Maybe I feel like these papers look a little fake today.,0.036,initial,1,-0.079,negative,pronoun_subject,False,True,False
+209,politics,28,maybe,plausibility,Maybe $50 will make them feel passable.,0.077,initial,1,0.0,neutral,none,False,False,False
+209,politics,28,i feel,emotional-shield,Maybe I feel like these papers look a little fake today.,0.143,initial,3,-0.079,negative,other,False,True,False
+210,politics,60,about,approximator,Only about 6 actual replies were visible and everything else was hidden or deleted.,0.072,initial,1,0.0,neutral,other,False,False,False
+210,politics,60,around,approximator,Earlier when it first got posted there was around 930ish comments.,0.652,medial,1,0.0,neutral,other,False,False,False
+211,politics,16,i think,shield,I think they would let him do that before they remove him.,0.0,initial,2,0.0,neutral,pronoun_subject,False,True,False
+212,politics,19,could,authorial-doubt,"Its hard to think that someone could be worse than fucker carlson, but somehow this prick has done it",0.307,medial,2,-0.8188,negative,auxiliary_VP,False,False,False
+213,politics,134,around,approximator,"We’re going to go through some very short-term pain, but we’re going to come out of this stronger than ever!”
+
+The nation will crumble around them and they’ll smile - as long as their dear leader keep",0.584,medial,1,0.8642,positive,other,False,False,False
+214,politics,162,i think,shield,THAT is how bad i think it is.,0.667,medial,2,-0.5423,negative,pronoun_subject,False,True,False
+214,politics,162,about,approximator,Republicans / independents will forget about it in 2 years.,0.661,medial,1,-0.2263,negative,pronoun_subject,False,False,False
+214,politics,162,may,authorial-doubt,"Yeah, this cycle they may be fucked.",0.611,medial,2,-0.4939,negative,auxiliary_VP,False,False,False
+214,politics,162,probably,plausibility,Hell they probably would believe it if they were told it was actually the Democrats fault.,0.156,initial,1,-0.8074,negative,other,False,False,False
+215,politics,48,about,approximator,And her friends were all about it.,0.735,medial,1,0.4767,positive,pronoun_subject,False,False,False
+215,politics,48,probably,plausibility,"My gen x, white Midwestern mom had said things hanging out with her girlfriends that would probably get me dragged into an unmarked van for repeating online.",0.58,medial,1,-0.0516,negative,other,False,True,False
+216,politics,31,could,authorial-doubt,"She could just look for a librarian job there, and probably get paid better.",0.053,initial,2,0.4404,positive,other,False,False,False
+216,politics,31,probably,plausibility,"She could just look for a librarian job there, and probably get paid better.",0.671,medial,1,0.4404,positive,other,False,False,False
+217,politics,26,sorta,approximator,The russian plan was based off the bad info that a majority of ukrainains and politicians would support them arriving and just sorta give up lol.,0.876,final,1,0.1868,positive,other,False,False,False
+218,politics,25,about,approximator,You could give literally zero fucks about wildlife *and still support shit like this*...,0.42,medial,1,-0.3612,negative,other,False,False,False
+218,politics,25,could,authorial-doubt,You could give literally zero fucks about wildlife *and still support shit like this*...,0.057,initial,2,-0.3612,negative,other,False,False,False
+219,politics,189,might,authorial-doubt,"Might not be a slogan, but then, I'm not sure shouting we hate trump is going to resolve anything either.",0.029,initial,2,-0.624,negative,other,False,True,True
+220,politics,35,around,approximator,"If this was around when Truth Social went public, would a stock like Truth Social been eligible for NASDAQ?",0.112,initial,1,0.7269,positive,other,False,False,False
+220,politics,35,could,authorial-doubt,I remember Trump was pissed had to wait 6 months before he could dump his stock.,0.762,medial,2,-0.7783,negative,other,False,True,False
+221,politics,18,kinda,approximator,Independence is kinda the whole point.,0.421,medial,1,0.0,neutral,determiner_NP,False,False,False
+222,politics,53,could,authorial-doubt,"I miss when the Internet was primarily text
+
+It was nice that you could have a general expectation of literacy among the users
+
+Nowadays it's a bunch of the dumbest people on the planet using voice to",0.216,medial,2,-0.2732,negative,auxiliary_VP,False,True,False
+223,politics,23,probably,plausibility,He probably wasn’t the best choice for the super secret undercover mission,0.041,initial,1,0.8442,positive,other,False,False,False
+223,politics,23,maybe,plausibility,Maybe he’s not that bright.,0.0,initial,1,-0.3412,negative,pronoun_subject,False,False,True
+224,politics,29,may,authorial-doubt,He would live to leave his mark on history however negative or evil  it may be,0.936,final,2,-0.8519,negative,auxiliary_VP,False,False,False
+225,politics,12,maybe,plausibility,Maybe Trump shouldn't give any speeches.,0.0,initial,1,0.0,neutral,other,False,False,False
+225,politics,12,maybe,plausibility,Maybe Trump should be in jail.,0.033,initial,1,0.0,neutral,other,False,False,False
+226,politics,86,around,approximator,"Calling him Chamberlain is a cheap shot—Starmer isn't ""appeasing"" Iran; he’s trying to keep the UK from being ""dragged into a war"" that he’s already stated is ""not our war."" The UK’s ""defensive only"" ",0.977,final,1,-0.3806,negative,none,False,False,True
+227,politics,11,maybe,plausibility,"Maybe, but Americans decided they wanted a screeching rancid yam instead.",0.0,initial,1,-0.6956,negative,none,False,False,False
+228,politics,12,could,authorial-doubt,All this so Elon could cosplay as President for a few months.,0.279,medial,2,0.0,neutral,other,False,False,False
+229,politics,13,around,approximator,But I wouldn't trust a 14 year old around Trump or his administration.,0.5,medial,1,-0.5504,negative,other,False,True,False
+230,politics,29,may,authorial-doubt,He would live to leave his mark on history however negative or evil  it may be,0.936,final,2,-0.8519,negative,auxiliary_VP,False,False,False
+231,politics,49,i guess,shield,I guess some dude walking around in it trick or treating on a night for kids to go out wouldn’t be a big deal.,0.018,initial,2,-0.0516,negative,other,False,True,False
+231,politics,49,around,approximator,I guess some dude walking around in it trick or treating on a night for kids to go out wouldn’t be a big deal.,0.255,medial,1,-0.0516,negative,other,False,True,False
+232,politics,49,i feel,emotional-shield,"Like I feel it's enough that anyone sane and with any common sense whatsoever who read it would come to the conclusion ""Yeah Trump 100% raped kids.""",0.034,initial,3,-0.2263,negative,pronoun_subject,False,True,False
+233,politics,29,i think,shield,"I mean if a convicted murderer went around saying that the victim deserves to die and that they felt absolutely no remorse, I think that factors into the sentencing.",0.752,medial,2,-0.8694,negative,determiner_NP,True,True,True
+233,politics,29,around,approximator,"I mean if a convicted murderer went around saying that the victim deserves to die and that they felt absolutely no remorse, I think that factors into the sentencing.",0.218,medial,1,-0.8694,negative,verb_form,True,True,True
+234,politics,19,probably,plausibility,My grandmother got very childish and sweet but that’s probably because she wasn’t a spoiled monster as a child,0.491,medial,1,0.099,positive,other,False,True,False
+235,politics,102,about,approximator,"*“You could not feel more superfluous in terms of making fun of the president because the Trump administration is an 18-wheeler full of monkeys and PCP that has crashed into a train full of diarrhea, ",0.898,final,1,0.5106,positive,none,False,False,True
+235,politics,102,around,approximator,"*“You could not feel more superfluous in terms of making fun of the president because the Trump administration is an 18-wheeler full of monkeys and PCP that has crashed into a train full of diarrhea, ",0.576,medial,1,0.5106,positive,none,False,False,True
+235,politics,102,could,authorial-doubt,"*“You could not feel more superfluous in terms of making fun of the president because the Trump administration is an 18-wheeler full of monkeys and PCP that has crashed into a train full of diarrhea, ",0.014,initial,2,0.5106,positive,other,False,False,True
+236,politics,38,may,authorial-doubt,[May Day](https://www.npr.org/2022/04/30/1095729592/what-is-may-day-history).,0.013,initial,2,0.0,neutral,other,False,False,False
+236,politics,38,may,authorial-doubt,[May Day](https://www.npr.org/2022/04/30/1095729592/what-is-may-day-history).,0.779,medial,2,0.0,neutral,other,False,False,False
+237,politics,375,about,approximator,Ron Taylor said that the bill is about oppressing a marginalized population.,0.697,medial,1,0.0,neutral,verb_form,False,False,False
+237,politics,375,could,authorial-doubt,"Brad Little (R) signed a bill on Tuesday that makes it a criminal offense for trans people to use the bathroom associated with their gender, which could carry a punishment of up to life in prison.",0.75,medial,2,-0.8979,negative,other,False,False,False
+237,politics,375,could,authorial-doubt,"752, the bathroom bill, [applies to all restrooms](https://www.lgbtqnation.com/2026/03/trans-people-could-face-life-in-under-bathroom-ban-passed-by-idaho-legislature/), including those maintained by p",0.414,medial,2,0.0,neutral,none,False,False,False
+238,politics,68,kind of,approximator,"I feel like the kind of people who struggle to make it to the polls on Election Day are the exact kind of people who usually end up working on Federal Holidays, so making Election Day a holiday doesn'",0.059,initial,1,0.6705,positive,other,False,True,False
+238,politics,68,kind of,approximator,"I feel like the kind of people who struggle to make it to the polls on Election Day are the exact kind of people who usually end up working on Federal Holidays, so making Election Day a holiday doesn'",0.362,medial,1,0.6705,positive,other,False,True,False
+238,politics,68,i feel,emotional-shield,"I feel like the kind of people who struggle to make it to the polls on Election Day are the exact kind of people who usually end up working on Federal Holidays, so making Election Day a holiday doesn'",0.0,initial,3,0.6705,positive,other,False,True,False
+239,politics,20,probably,plausibility,Getting Christians whipped up into a frenzy only to get butchered is probably the most common crusade outcome tbh lol,0.59,medial,1,0.128,positive,determiner_NP,False,False,False
+240,politics,178,i think,shield,"Regardless of how you feel about Booker, I think he's  making a good point, **and we know WHY!**
+
+Snippet:
+
+* Sen.",0.36,medial,2,0.4926,positive,pronoun_subject,False,True,False
+240,politics,178,about,approximator,"Regardless of how you feel about Booker, I think he's  making a good point, **and we know WHY!**
+
+Snippet:
+
+* Sen.",0.237,medial,1,0.4926,positive,other,False,True,False
+240,politics,178,about,approximator,">“*Why didn’t he do this weeks ago when we started seeing the suffering of folks at the airports?* And remember, **this fight has never been about TSA**,” he added.",0.866,final,1,-0.7269,negative,other,False,False,True
+241,politics,25,maybe,plausibility,> Kash Patel is maybe the only person in the administration who is stupider than Trump.,0.184,initial,1,-0.5423,negative,determiner_NP,False,False,False
+242,politics,191,about,approximator,"Because that is not about character or ethics, but institutional failure.",0.274,medial,1,-0.6652,negative,other,True,False,True
+242,politics,191,probably,plausibility,"And to be clear here, enemy doesn't necessarily or even primarily mean foreign forces of whatever nature, but your very own political and economic elites just as well and probably even more.",0.9,final,1,0.296,positive,other,False,False,False
+243,politics,32,i think,shield,"I think Vance is trying to keep it together to next January, but this current him wanting to nuke Iran on top of his deteriorating health might push up the time table.",0.0,initial,2,0.296,positive,other,False,True,False
+243,politics,32,might,authorial-doubt,"I think Vance is trying to keep it together to next January, but this current him wanting to nuke Iran on top of his deteriorating health might push up the time table.",0.826,final,2,0.296,positive,other,False,True,False
+244,politics,23,might,authorial-doubt,An idea so stupid it just might work.,0.703,medial,2,-0.656,negative,other,True,False,False
+245,politics,86,about,approximator,"Trump is too much of a narcissist to worry about it, I'm guessing, But some Republicans in Congress are more likely to be tuned in and may exert pressure on him between now and then.",0.264,medial,1,-0.5789,negative,pronoun_subject,False,True,False
+245,politics,86,may,authorial-doubt,"Trump is too much of a narcissist to worry about it, I'm guessing, But some Republicans in Congress are more likely to be tuned in and may exert pressure on him between now and then.",0.769,medial,2,-0.5789,negative,other,False,True,False
+246,politics,15,could,authorial-doubt,How could Texas be run any worse at this point?,0.106,initial,2,-0.4767,negative,other,False,False,False
+247,politics,59,could,authorial-doubt,"Remember, their argument is that perverts attracted to women could pretend to be trans to enter women's spaces.",0.559,medial,2,-0.5994,negative,other,False,False,False
+247,politics,59,probably,plausibility,Lesbians will probably be on the list too.,0.333,medial,1,0.0,neutral,auxiliary_VP,False,False,False
+248,politics,106,might,authorial-doubt,At that point his malignant hold on the GOP would break and whats left might be willing to cut bait and drop his orange hide to save whats left of their own hides.,0.436,medial,2,-0.34,negative,auxiliary_VP,False,False,False
+249,politics,23,probably,plausibility,"Honestly, if I wasn't an atheist already, watching these people embrace an evil circus clown as their leader probably would have done it.",0.796,medial,1,-0.0258,neutral,other,False,True,False
+250,politics,55,somewhat,approximator,"That’s a somewhat normal (still bad, but not unheard of) part of war.",0.13,initial,1,-0.816,negative,other,False,False,True
+250,politics,55,about,approximator,Why is no one talking about the fact that he’s doing the written equivalent of screaming on a street corner with a knife.,0.182,initial,1,-0.5859,negative,determiner_NP,True,False,True
+250,politics,55,i feel,emotional-shield,I feel like I’m taking crazy pills!,0.0,initial,3,0.1007,positive,other,False,True,False
+251,politics,55,somewhat,approximator,"That’s a somewhat normal (still bad, but not unheard of) part of war.",0.13,initial,1,-0.816,negative,other,False,False,True
+251,politics,55,about,approximator,Why is no one talking about the fact that he’s doing the written equivalent of screaming on a street corner with a knife.,0.182,initial,1,-0.5859,negative,determiner_NP,True,False,True
+251,politics,55,i feel,emotional-shield,I feel like I’m taking crazy pills!,0.0,initial,3,0.1007,positive,other,False,True,False
+252,politics,82,kind of,approximator,"It's always kind of funny, if also sad and depressing, that Trump thinks saying ""This person I hired for this very important role actually is really stupid and bad and terrible for the job"" and someho",0.047,initial,1,-0.911,negative,other,True,True,False
+253,politics,15,maybe,plausibility,Maybe this is the extinction burst?,0.0,initial,1,0.0,neutral,determiner_NP,False,False,False
+253,politics,15,i feel,emotional-shield,I feel like we have to be getting close...,0.0,initial,3,0.3612,positive,other,False,True,False
+254,politics,209,about,approximator,Trump obviously lies about the state of the war in order to manipulate the markets.,0.253,medial,1,-0.7717,negative,determiner_NP,False,False,False
+254,politics,209,about,approximator,"Trump lied about having ""productive conversations"" with Iranian leaders.",0.181,initial,1,-0.3818,negative,verb_form,False,False,False
+254,politics,209,about,approximator,"He lied about the war ""winding down"" while he was simultaneously sending thousands of more troops to the region and demand more money from the government to continue funding operation epic *failure*.",0.055,initial,1,-0.8834,negative,determiner_NP,True,False,False
+254,politics,209,about,approximator,"And most of all, him and his cabinet continue to lie about the pretext for this war.",0.714,medial,1,-0.6833,negative,determiner_NP,False,False,False
+254,politics,209,about,approximator,"A war that ignores lessons from history about what happens when the US tries ""regime change"" in the middle east.",0.446,medial,1,-0.7184,negative,other,False,False,False
+254,politics,209,kind of,approximator,This kind of corruption is unprecedented.,0.146,initial,1,0.0,neutral,other,False,False,False
+255,politics,43,could,authorial-doubt,"It isnt a ""could"".",0.611,medial,2,0.0,neutral,none,False,False,False
+256,politics,13,could,authorial-doubt,Could have had a public option too if not for a couple jerks.,0.0,initial,2,-0.2732,negative,auxiliary_VP,False,False,True
+257,politics,25,could,authorial-doubt,Could the ‘source’ be the use of common knowledge?,0.02,initial,2,0.0,neutral,determiner_NP,False,False,False
+258,politics,33,i think,shield,"I think that he probably already says it *privately*, but it’s anyone’s guess when the dementia will cause him to say it *publicly*
+
+Hell, it may have already happened, but got covered up",0.0,initial,2,-0.8126,negative,determiner_NP,False,True,False
+258,politics,33,may,authorial-doubt,"I think that he probably already says it *privately*, but it’s anyone’s guess when the dementia will cause him to say it *publicly*
+
+Hell, it may have already happened, but got covered up",0.759,medial,2,-0.8126,negative,auxiliary_VP,False,True,False
+258,politics,33,probably,plausibility,"I think that he probably already says it *privately*, but it’s anyone’s guess when the dementia will cause him to say it *publicly*
+
+Hell, it may have already happened, but got covered up",0.086,initial,1,-0.8126,negative,other,False,True,False
+259,politics,43,i guess,shield,I guess they see themselves in him and wanted to feel like one of their own was winning.,0.011,initial,2,0.7096,positive,pronoun_subject,False,True,False
+260,politics,34,maybe,plausibility,"I’m not saying it’s morally correct, it’s obviously reprehensible, but maybe we shouldn’t see democracy as some eternally good and correct system of governance.",0.444,medial,1,0.5927,positive,pronoun_subject,False,True,True
+261,politics,29,probably,plausibility,">Also, Pete probably feels intimidated by people who are better than him in every single way.",0.129,initial,1,0.0,neutral,other,False,False,False
+262,politics,42,kind of,approximator,This is exactly the kind of wasteful spending Republicans claim to oppose.,0.27,medial,1,0.0,neutral,other,False,False,False
+263,politics,67,kind of,approximator,Experts are flagging the fact that Iran has spent decades preparing for exactly this kind of asymmetric warfare.,0.759,medial,1,-0.296,negative,other,False,False,False
+264,politics,44,kind of,approximator,"This is kind of a full circle moment, since Tennessee was also ground zero for the Scopes monkey trials.",0.077,initial,1,0.0,neutral,determiner_NP,False,False,False
+265,politics,75,i think,shield,"The fact that he was elected before and elected again is going to be of particular note to history, I think.",0.926,final,2,0.0,neutral,none,False,True,False
+266,politics,67,kind of,approximator,Experts are flagging the fact that Iran has spent decades preparing for exactly this kind of asymmetric warfare.,0.759,medial,1,-0.296,negative,other,False,False,False
+267,politics,23,could,authorial-doubt,That fills positions that could be kept for rich white kids.,0.433,medial,2,0.5574,positive,auxiliary_VP,False,False,False
+268,politics,217,about,approximator,"If there’s one thing we all know about Trump, it’s that he is not a “details” man.",0.439,medial,1,0.0,neutral,other,False,False,True
+268,politics,217,may,authorial-doubt,"WASHINGTON, DC – As the unyielding Iranian government enters a fifth full week hoping to weather the [military storm unleashed by Donald Trump](https://inews.co.uk/news/britains-minehunter-warship-off",0.846,final,2,0.4215,positive,none,False,False,False
+268,politics,217,may,authorial-doubt,"Allies, NBC reported, are concerned Trump “may not be receiving – or absorbing – the complete picture of the war”.",0.404,medial,2,0.0,neutral,other,False,False,True
+269,politics,46,around,approximator,The road to MTG gaining even a little bit of trust wraps around the planet several times.,0.64,medial,1,0.7037,positive,determiner_NP,False,False,False
+270,politics,109,i think,shield,But I think there is a reason Bernie could relate to people you never would expect to root for him.,0.04,initial,2,0.0,neutral,other,False,True,True
+270,politics,109,kind of,approximator,Kind of like they are loosing what it is that they stand for.,0.0,initial,1,0.3612,positive,other,False,False,False
+270,politics,109,could,authorial-doubt,But I think there is a reason Bernie could relate to people you never would expect to root for him.,0.374,medial,2,0.0,neutral,other,False,True,True
+271,politics,26,might,authorial-doubt,The predominantly white stat might be overplayed a bit considering many minorities will understandably be wary of the authorities both historically and particularly in today's environment.,0.154,initial,2,0.0,neutral,auxiliary_VP,False,False,False
+272,politics,71,maybe,plausibility,"IMO remove the current Right-Wing government, and maybe something better can come out of the Knesset.",0.554,medial,1,0.4404,positive,verb_form,False,False,False
+272,politics,71,imo,emotional-shield,"IMO remove the current Right-Wing government, and maybe something better can come out of the Knesset.",0.059,initial,3,0.4404,positive,other,False,False,False
+273,politics,19,kind of,approximator,Hundreds is kind of wild for you to say.,0.3,medial,1,0.0,neutral,other,False,False,False
+274,politics,94,may,authorial-doubt,">Article I; Section 4: Elections
+
+>The Times, Places and Manner of holding Elections for Senators and Representatives, shall be prescribed in each State by the Legislature thereof; but the Congress ma",0.67,medial,2,0.0,neutral,none,False,True,False
+275,politics,70,might,authorial-doubt,"However, given that the attacker was directly motivated by the deaths of his niece and nephew due to an Israeli airstrike in Lebanon, perhaps bringing the genocidal apartheid state under control and s",0.803,final,2,-0.1779,negative,none,False,False,False
+275,politics,70,perhaps,plausibility,"However, given that the attacker was directly motivated by the deaths of his niece and nephew due to an Israeli airstrike in Lebanon, perhaps bringing the genocidal apartheid state under control and s",0.432,medial,1,-0.1779,negative,verb_form,False,False,False
+276,politics,27,i think,shield,"I think Trump's just really insane by this point, and he was already stupid, so he's doing stupid stuff that's backfiring on him.",0.0,initial,2,-0.8766,negative,other,True,True,False
+277,politics,11,i think,shield,I think they meant Obama.,0.0,initial,2,0.0,neutral,pronoun_subject,False,True,False
+278,politics,89,around,approximator,And they are so used to him nodding off they just keep talking around him and he just goes.,0.725,medial,1,0.0,neutral,other,False,False,False
+278,politics,89,around,approximator,"You can't deny it, you can't get around it.",0.953,final,1,0.2584,positive,pronoun_subject,False,False,False
+279,politics,18,maybe,plausibility,"I had to read that headline a few times over to understand it, but maybe it’s just me.",0.779,medial,1,0.0,neutral,pronoun_subject,False,True,False
+280,politics,21,about,approximator,Is there anything about JD's life that shows he has any sort of sincere faith or is this just a grift?,0.176,initial,1,0.6012,positive,other,False,False,False
+280,politics,21,sort of,approximator,Is there anything about JD's life that shows he has any sort of sincere faith or is this just a grift?,0.549,medial,1,0.6012,positive,other,False,False,False
+281,politics,94,i think,shield,I think she was a true believer who deep down was beginning to question things he was obviously doing but the propaganda worked on her.,0.0,initial,2,-0.1531,negative,pronoun_subject,False,True,False
+282,politics,136,could,authorial-doubt,"They’ve made a lot of money, and it would be great if we could nationalize those prisons and give these friends a turn experiencing their own very profitable services.",0.377,medial,2,0.8858,positive,other,False,False,False
+283,politics,89,around,approximator,And they are so used to him nodding off they just keep talking around him and he just goes.,0.725,medial,1,0.0,neutral,other,False,False,False
+283,politics,89,around,approximator,"You can't deny it, you can't get around it.",0.953,final,1,0.2584,positive,pronoun_subject,False,False,False
+284,politics,151,i think,shield,"I think people forget sometimes, that republican primaries get way nastier than anything else.",0.021,initial,2,-0.6369,negative,other,False,True,False
+285,politics,31,sort of,approximator,That they didn’t have any sort of contingency plan on dealing with an administration like this means they either wanted it or they were woefully unprepared.,0.167,initial,1,-0.0516,negative,other,False,False,False
+286,politics,125,could,authorial-doubt,"They don’t care if they are the underdog sanctioned to high hell 
+
+Them doing this letter, written in this style of rhetoric,  is more direct damage to Trump than anything they could have done (beside",0.5,medial,2,-0.7076,negative,auxiliary_VP,False,False,False
+287,politics,15,i think,shield,"I like where your head is at but I think they mean this guy
+
+https://youtu.be/cd9q2o4Sx04",0.371,medial,2,0.1901,positive,pronoun_subject,False,True,False
+288,politics,32,probably,plausibility,White House probably the least credible source for transparancy on Trump's health condition.,0.13,initial,1,0.0,neutral,determiner_NP,False,False,False
+289,politics,39,might,authorial-doubt,"If they haven't done it then, it's likely they might not do it later.",0.681,medial,2,0.0,neutral,other,False,False,True
+290,politics,30,i think,shield,"This is also, I think, a crucial part of his mysterious appeal to some people.",0.179,initial,2,0.0,neutral,none,False,True,False
+291,politics,118,around,approximator,"Most of the candidates were neolibs (all but 3, and only 2 of those were even possible winners), and people ended up coalescing around the most old guard of them all (mostly due to Clyburn endorsing h",0.619,medial,1,0.631,positive,determiner_NP,False,False,False
+292,politics,106,might,authorial-doubt,"Only if it is known they will be tortured, hence why that person was deported to el salvador and not venezuela where opposing gangs might do something like that.",0.82,final,2,-0.2732,negative,auxiliary_VP,False,False,True
+293,politics,61,about,approximator,This is exactly what people were worried about in 2024.,0.745,medial,1,-0.296,negative,other,False,False,False
+293,politics,61,might,authorial-doubt,"We are currently playing a high-stakes game of chicken with the Strait of Hormuz, and the guy at the wheel might not even remember what he tweeted four hours ago.",0.66,medial,2,0.2023,positive,other,False,False,True
+294,politics,37,could,authorial-doubt,Either that or they wish they could be you and have a white son.,0.484,medial,2,0.4019,positive,auxiliary_VP,False,False,False
+294,politics,37,probably,plausibility,Seems like the parents of your son's friend would probably pick your son over theirs for a job too.,0.515,medial,1,0.6908,positive,other,False,False,False
+295,politics,104,could,authorial-doubt,He was also not to participate in any matter that could have a “direct and predictable effect on my financial interests in the virtual currency” until his bitcoin and other crypto-related products wer,0.242,medial,2,0.2732,positive,auxiliary_VP,False,True,True
+296,politics,16,around,approximator,Guess who won’t be around then?,0.613,medial,1,0.0,neutral,other,False,False,False
+297,politics,79,probably,plausibility,Probably because Trump wants to be the big boss and not want serious negotiations with a likely Speaker Jeffries (D) as opposed to the present Speaker Toady aka Johnson (R).,0.006,initial,1,0.0,neutral,other,False,False,True
+298,politics,12,might,authorial-doubt,"Guys, I’m starting to think the US might be the actual terrorists",0.538,medial,2,-0.6249,negative,auxiliary_VP,False,True,False
+299,politics,22,might,authorial-doubt,"if Alito starts writing his memoirs in the hospital gift shop, we might need to start planning the Supreme Court Bingo night!",0.528,medial,2,0.7777,positive,verb_form,False,False,False
+300,technology,24,could,authorial-doubt,What could possibly go wrong by using a tool developed by billionaires to inform yourself?,0.056,initial,2,-0.4767,negative,adverb,True,False,False
+300,technology,24,possibly,plausibility,What could possibly go wrong by using a tool developed by billionaires to inform yourself?,0.122,initial,1,-0.4767,negative,other,True,False,False
+301,technology,67,possibly,plausibility,"But the cynic in me knows that nothing will be likely done until it's too late, and even then, possibly still nothing will be done.",0.733,medial,1,-0.4767,negative,other,False,True,True
+302,technology,15,i guess,shield,I guess you would know better than the Siri engineer that told me that lol,0.0,initial,2,0.6908,positive,pronoun_subject,False,True,False
+303,technology,56,might,authorial-doubt,We might just say fuck it and ditch the grandkids to drop acid and follow Billy Strings like the old days.,0.047,initial,2,-0.4767,negative,other,False,False,False
+304,technology,171,possibly,plausibility,> One of the more curious details to emerge from the publication of Claude Code's source is that Anthropic tries to hide AI authorship from contributions to public code repositories – possibly a respo,0.669,medial,1,0.2247,positive,determiner_NP,False,False,False
+305,technology,24,i feel,emotional-shield,I feel like I've been reading different versions of this title for the past 5+ years.,0.0,initial,3,0.3612,positive,other,False,True,False
+306,technology,54,kinda,approximator,"The whole ""agi is x days away"" talk point by big tech ceo kinda go to shit when you realize that if that was the case theyd be putting trillions in pure theory just to be the ond manipulating the wolr",0.211,medial,1,-0.7037,negative,other,False,False,False
+307,technology,29,maybe,plausibility,"It is still enabled, basically the environment just makes it think it is a legit copy, so there should be no performance gains (if anything maybe a performance hit)",0.854,final,1,-0.5,negative,determiner_NP,True,False,True
+308,technology,151,i think,shield,I think it's real to be pissed about this as there is simply zero trust that any of the potential benefits will ever be passed to consumers.,0.0,initial,2,0.1779,positive,pronoun_subject,False,True,False
+308,technology,151,about,approximator,I think it's real to be pissed about this as there is simply zero trust that any of the potential benefits will ever be passed to consumers.,0.221,medial,1,0.1779,positive,determiner_NP,False,True,False
+308,technology,151,around,approximator,"Another factor is, now that Nintendo has seemingly abandoned physical media and Xbox is barely even competing, who else is around to punish Sony for getting greedy here and taking advantage of the mom",0.57,medial,1,-0.7717,negative,other,False,False,False
+308,technology,151,might,authorial-doubt,I don't have numbers but I'm honestly not sure how mad or even surprised I can be that they might want to pull features to lower cost in this environment.,0.61,medial,2,0.7183,positive,other,False,True,True
+309,technology,86,maybe,plausibility,Maybe the truth is that we don't really *need* new electronics for the majority of things we do.,0.0,initial,1,0.3182,positive,determiner_NP,False,False,False
+310,technology,54,more or less,approximator,But you could more or less play Sonic on a 486 and that's all that most people cared about.,0.154,initial,1,0.8005,positive,other,False,False,False
+310,technology,54,about,approximator,But you could more or less play Sonic on a 486 and that's all that most people cared about.,0.934,final,1,0.8005,positive,none,False,False,False
+310,technology,54,could,authorial-doubt,But you could more or less play Sonic on a 486 and that's all that most people cared about.,0.088,initial,2,0.8005,positive,other,False,False,False
+311,technology,11,kind of,approximator,"Yea, I kind of trust China more than Epstein Emirates, thanks....",0.108,initial,1,0.7102,positive,other,False,True,False
+312,technology,63,i think,shield,I think the evidence that ai makes engineers work faster is still up for debate or at the very least the speed up percentage.,0.0,initial,2,0.0,neutral,determiner_NP,False,True,False
+313,technology,94,around,approximator,It's all part of it they just bulldog around with unlimited bags of money until they find something to bite.,0.417,medial,1,0.0,neutral,other,False,False,False
+313,technology,94,imo,emotional-shield,"Articles a little disingenuous imo, I imagine just get people to click so everyone's like "" yeah were winning!""
+
+
+
+This is pretty much how it's always been.",0.212,medial,3,0.8972,positive,none,False,True,False
+314,technology,10,i feel,emotional-shield,I feel like CEOs are even dumber than we imagined,0.0,initial,3,0.0,neutral,other,False,True,False
+315,technology,19,around,approximator,"""Develop,"" it's been around for at least a decade and a half, likely two.",0.288,medial,1,0.0,neutral,other,False,False,False
+315,technology,19,might,authorial-doubt,"Israeli tech, I might add.",0.615,medial,2,0.0,neutral,other,False,True,False
+316,technology,124,could,authorial-doubt,"This made them wonder whether the particles could slip through barriers in the eye, too.*
+
+They were exploiting a natural phenonmenon of sperm's ability to penterate celluar barriers to act as a carri",0.19,initial,2,0.2263,positive,other,False,False,False
+317,technology,51,probably,plausibility,"My dad said he was on a toll road in Texas, probably in the 1950s.",0.667,medial,1,0.0,neutral,other,False,True,False
+318,technology,62,could,authorial-doubt,"It then released an uninstaller for one of the programs that merely made the program's files visible while also installing additional software that could not be easily removed, collected an email addr",0.556,medial,2,-0.2584,negative,other,False,False,True
+319,technology,95,perhaps,plausibility,"Over time, that value will flow back into the economy, to companies, to communities, and increasingly to individuals.""
+
+It will flow back to short sellers perhaps.",0.951,final,1,0.34,positive,none,False,False,False
+320,technology,18,i think,shield,I think Oracle just proved they’re doing it for cheaper labor they can abuse with the visa requests.,0.0,initial,2,-0.6369,negative,other,False,True,False
+321,technology,15,could,authorial-doubt,At no point could I predict what the next word in that sentence would be.,0.164,initial,2,-0.2263,negative,pronoun_subject,True,True,True
+322,technology,10,imo,emotional-shield,Safer in an autonomous car than these wild drivers imo,0.944,final,3,0.4215,positive,none,False,False,False
+323,technology,24,i feel,emotional-shield,"Things like this are why I feel were a long way from Artificial General Intelligence, and it's definitely not going to be through LLMs",0.187,initial,3,0.8074,positive,auxiliary_VP,False,True,True
+324,technology,62,probably,plausibility,"Of course, with this admin, instead of getting the correct ruling, they'd probably just rule the casino as a 'legitimate' futures market.",0.54,medial,1,0.0,neutral,other,False,False,False
+325,technology,15,maybe,plausibility,Maybe the billionaires will do what Congress hasn’t and stop Trump from committing war crimes,0.0,initial,1,-0.7003,negative,determiner_NP,False,False,False
+326,technology,75,maybe,plausibility,"You have no need to learn to problem solve if a handy chatbot solves all your problems for you 
+
+By restricted I dont mean banned, but shouldnt be used for schoolwork/homework etc 
+
+Or maybe a special",0.665,medial,1,0.2824,positive,determiner_NP,True,True,True
+327,technology,99,i think,shield,Every time I think I nuke the update system they find a way to turn it back on again.,0.129,initial,2,0.0,neutral,pronoun_subject,False,True,False
+328,technology,167,around,approximator,"Gina Raimondo said
+
+> *“If you redesign a chip around a particular cut line that enables them to do AI, I’m going to control it the very next day,” she said in a warning to Nvidia, which had tried to ",0.113,initial,1,-0.5423,negative,determiner_NP,False,True,False
+329,technology,32,probably,plausibility,You should probably be barred from publishing in reputable journals again.,0.149,initial,1,0.0,neutral,auxiliary_VP,False,False,False
+330,technology,18,i believe,shield,I believe it is used in MRI machines to super cool the magnets.,0.0,initial,2,0.7351,positive,pronoun_subject,False,True,False
+331,technology,13,i believe,shield,"I believe in God
+
+And I believe that God
+
+Believes in Claude  
+/s",0.0,initial,2,0.4939,positive,other,False,True,False
+331,technology,13,i believe,shield,"I believe in God
+
+And I believe that God
+
+Believes in Claude  
+/s",0.338,medial,2,0.4939,positive,other,False,True,False
+332,technology,12,probably,plausibility,The latest Prius would probably sell well if it was a BEV.,0.397,medial,1,0.2732,positive,other,False,False,False
+333,technology,47,may,authorial-doubt,"Streaming peaked years ago when it was a low cost and wasn't a terrible experience
+
+Now it's just price rise after price rise we may as well just buy physical media again atleast doing that we won't h",0.504,medial,2,0.3724,positive,other,True,False,False
+334,technology,22,i think,shield,I think we need grammar nazis more than ever to prop up society and steer away from normalizing insanity and chaos!,0.0,initial,2,-0.8268,negative,pronoun_subject,False,True,False
+335,technology,20,i guess,shield,I guess maybe the Enron guys in 2002?,0.0,initial,2,0.0,neutral,other,False,True,False
+335,technology,20,maybe,plausibility,I guess maybe the Enron guys in 2002?,0.216,medial,1,0.0,neutral,determiner_NP,False,True,False
+336,technology,13,kind of,approximator,This is the kind of story that would produce multiple submissions if true.,0.162,initial,1,0.4215,positive,other,False,False,False
+337,technology,133,around,approximator,"It draws a line around what can and can’t be done going forward, especially around targeting funding based on viewpoint.",0.142,initial,1,0.0,neutral,other,False,False,False
+337,technology,133,around,approximator,"It draws a line around what can and can’t be done going forward, especially around targeting funding based on viewpoint.",0.642,medial,1,0.0,neutral,other,False,False,False
+338,technology,24,possibly,plausibility,Possibly because AI is a bubble and they're all so jacked to the tits with PIK instead of capital they need to reduce costs.,0.0,initial,1,-0.2263,negative,other,False,False,False
+339,technology,72,probably,plausibility,Most I've transported is probably like 3 books at the same time.,0.391,medial,1,0.3612,positive,other,False,True,False
+340,technology,29,maybe,plausibility,Maybe this isn’t so bad if we go to passkey.,0.0,initial,1,-0.6696,negative,determiner_NP,False,False,False
+341,technology,23,could,authorial-doubt,"I’d love an NBA refbot that could count the number of steps a player takes, but that level of math is probably impossible.",0.23,medial,2,0.4118,positive,other,False,True,False
+341,technology,23,probably,plausibility,"I’d love an NBA refbot that could count the number of steps a player takes, but that level of math is probably impossible.",0.836,final,1,0.4118,positive,other,False,True,False
+342,technology,35,around,approximator,I have been a professional for longer than these LLMs have been around.,0.901,final,1,0.0,neutral,none,False,True,False
+343,technology,23,could,authorial-doubt,"I’d love an NBA refbot that could count the number of steps a player takes, but that level of math is probably impossible.",0.23,medial,2,0.4118,positive,other,False,True,False
+343,technology,23,probably,plausibility,"I’d love an NBA refbot that could count the number of steps a player takes, but that level of math is probably impossible.",0.836,final,1,0.4118,positive,other,False,True,False
+344,technology,38,might,authorial-doubt,Algorithmic social media might be the most destructive technology we’ve invented.,0.309,medial,2,-0.6478,negative,auxiliary_VP,False,False,False
+345,technology,13,kind of,approximator,"""What kind of operating system does it use?""
+
+""Vista.""
+
+We're going to die!!""",0.078,initial,1,-0.6688,negative,verb_form,False,False,False
+346,technology,12,sort of,approximator,Does any sort of agency hate him for this one simple trick?,0.153,initial,1,-0.6361,negative,other,False,False,False
+347,technology,75,maybe,plausibility,"You have no need to learn to problem solve if a handy chatbot solves all your problems for you 
+
+By restricted I dont mean banned, but shouldnt be used for schoolwork/homework etc 
+
+Or maybe a special",0.665,medial,1,0.2824,positive,determiner_NP,True,True,True
+348,technology,14,might,authorial-doubt,"You know, I'm starting to think that the Ellison's might be the bad guys..",0.689,medial,2,-0.5423,negative,auxiliary_VP,False,True,False
+349,technology,36,could,authorial-doubt,"Whelp, the article specifically includes home and office, mentioning putting them in light fixtures, and also says the chip is less than 1mm and could fit in smart phones :p
+
+Data centers would just r",0.69,medial,2,0.7351,positive,other,False,False,False
+350,technology,55,could,authorial-doubt,"True (if anything I'd say it's a question on the purpose of the facility if it's storage or compute, although truthfully you could probably single which ones out by a W/M^2 requirement)
+
+But if it's a",0.411,medial,2,0.431,positive,adverb,False,True,False
+350,technology,55,probably,plausibility,"True (if anything I'd say it's a question on the purpose of the facility if it's storage or compute, although truthfully you could probably single which ones out by a W/M^2 requirement)
+
+But if it's a",0.431,medial,1,0.431,positive,other,False,True,False
+351,technology,390,could,authorial-doubt,"Looks like they found an edge case where the orchestrator / coordinator layer's  super basic tool permission layer could be skipped, but everything then still passes through a safety layer that classi",0.388,medial,2,0.7845,positive,auxiliary_VP,False,False,False
+351,technology,390,could,authorial-doubt,"The agent could generate persuasive rationalizations, such as ""this is safe because the user implicitly approved it earlier,"" or ""this target is definitely agent-owned."" If the classifier reads those,",0.054,initial,2,0.8126,positive,other,False,False,False
+352,technology,37,might,authorial-doubt,"> it sounds like creating an app that puts another app on an iPhone, which you then might have to tweak, is being treated as a violation of this necessity to be “self-contained.”
+
+right, that makes se",0.412,medial,2,0.128,positive,auxiliary_VP,False,False,False
+353,technology,86,i believe,shield,"There was a post on this very sub, I believe (that mods took down), where a user shared contents of the app on iOS where the functionalities reported to users (e.g.",0.226,medial,2,0.34,positive,none,False,True,False
+354,technology,94,about,approximator,My house has a 3 ton unit so to cool it I'd need about 9 to 12 tons of ice in summer.,0.588,medial,1,0.3774,positive,other,False,True,False
+354,technology,94,maybe,plausibility,"Maybe buy two 55 gallon drums and cut one down and coat it in cooper and fill the void with charcoal, making a thermos basically and use that for ice storage.",0.0,initial,1,-0.2732,negative,other,False,False,False
+354,technology,94,i feel,emotional-shield,Yeah they definitely need to scale this up but I feel going from a solar panel to a lead acid battery to ice seems a bit inefficient.,0.353,medial,3,0.3506,positive,verb_form,False,True,False
+355,technology,88,probably,plausibility,"OnlyOffice is apparently closer to MS Office in interface Design and apparently has better compatibility with MS Office files, which is probably why France seemingly favored it over LibreOffice.",0.701,medial,1,0.6908,positive,other,False,False,False
+355,technology,88,probably,plausibility,I also suspect it is probably a better base if you want to fork your own project.,0.272,medial,1,0.25,positive,determiner_NP,False,True,False
+356,technology,21,sort of,approximator,"""Software you run on your PC can access resources on a PC."" sort of argument.",0.818,final,1,-0.4201,negative,other,False,False,False
+357,technology,131,i think,shield,I think the moon is very important as an orbital slingshot to other planets though.,0.012,initial,2,0.2716,positive,determiner_NP,False,True,False
+357,technology,131,i think,shield,I think a large part is a staging ground setup.,0.021,initial,2,0.0,neutral,determiner_NP,False,True,False
+357,technology,131,i think,shield,"Although the orbiting station I think has now been dismissed, there are still plans for a base and comprehensive comunication relays setup to assist in future robotic landings/automations.",0.165,initial,2,0.25,positive,auxiliary_VP,False,True,False
+357,technology,131,about,approximator,You could use that argument about anything though couldnt you.,0.452,medial,1,-0.3612,negative,verb_form,False,False,False
+357,technology,131,could,authorial-doubt,You could use that argument about anything though couldnt you.,0.065,initial,2,-0.3612,negative,other,False,False,False
+358,technology,12,maybe,plausibility,Maybe if the US still had a functioning consumer financial protection bureau...,0.0,initial,1,0.0,neutral,other,False,False,False
+359,technology,61,could,authorial-doubt,I could really go for a few years of “Don’t be Evil” again.,0.034,initial,2,0.0,neutral,adverb,False,True,False
+360,technology,82,could,authorial-doubt,You could download 10 MB and seed that to any figure depending on how long you stay in the swarm and how popular the pieces are you have.,0.029,initial,2,0.4215,positive,other,False,False,False
+361,technology,19,i guess,shield,Better late than never I guess.,0.742,medial,2,0.4404,positive,none,False,True,True
+361,technology,19,about,approximator,I remember seeing posts about VRCForce scams a year ago on Reddit.,0.364,medial,1,-0.5859,negative,other,False,True,False
+362,technology,57,about,approximator,Didn't the board try to fire him years ago but everybody there who had a chance at stock options threatened to bolt to Microsoft so Altman was retained while all the people concerned about his ethics ,0.847,final,1,-0.3928,negative,determiner_NP,False,False,False
+362,technology,57,kind of,approximator,"Does this end up being like a, ""why won't anybody in Trump's cabinet stop him"" kind of moment?",0.84,final,1,0.0772,positive,other,False,False,False
+363,technology,82,i guess,shield,And now I guess even higher privileged levels.,0.174,initial,2,0.4404,positive,other,False,True,False
+363,technology,82,could,authorial-doubt,"Gameguard could be bypassed by overwriting entries in the function import table for the executable for doing things like opening files, for example.",0.068,initial,2,0.3612,positive,auxiliary_VP,False,False,False
+364,technology,54,around,approximator,But he needs it as part of his hype black box to maintain the absurd stock fraud with magical future blockbuster products that are always just around the corner.,0.901,final,1,0.0387,neutral,determiner_NP,False,False,False
+364,technology,54,could,authorial-doubt,It's a shame Musk didn't just sell off Tesla so they could just focus on making cars people want and building out great charging networks.,0.384,medial,2,0.3182,positive,other,False,False,False
+365,technology,15,i feel,emotional-shield,I feel it’s more of who’s in charge than them having issues getting it certified,0.0,initial,3,0.0,neutral,pronoun_subject,False,True,False
+366,technology,24,around,approximator,"They should just ban social media, that would solve the whole mass surveillance issue with trying to keep it around and age gate it.",0.826,final,1,-0.4215,negative,other,True,False,False
+367,technology,27,might,authorial-doubt,Might as well start the parsing where it’s convenient.,0.0,initial,2,0.2732,positive,other,False,False,False
+368,technology,15,maybe,plausibility,Maybe this will finally bring back server browsers in fps games with functional anti cheat,0.0,initial,1,-0.6486,negative,determiner_NP,False,False,False
+369,technology,32,i guess,shield,"I dunno, I guess we'll find out when we die.",0.205,medial,2,-0.5994,negative,pronoun_subject,False,True,False
+370,technology,11,probably,plausibility,"It is, but they probably afraid other countries do the same",0.271,medial,1,0.0,neutral,other,False,False,False
+371,technology,31,imo,emotional-shield,"This relatively mundane work should really be done by the journal, imo.",0.944,final,3,0.0,neutral,none,False,False,False
+372,technology,64,about,approximator,Maybe it’s tin foil hat stuff but something always just seemed really off about this whole situation.,0.752,medial,1,0.0,neutral,determiner_NP,False,False,False
+372,technology,64,maybe,plausibility,Maybe it’s tin foil hat stuff but something always just seemed really off about this whole situation.,0.02,initial,1,0.0,neutral,pronoun_subject,False,False,False
+373,technology,51,kinda,approximator,Kinda the dietary fiber cheat imo; all I gotta do is consistently eat 1 wrap a day.,0.0,initial,1,-0.4588,negative,determiner_NP,False,True,False
+373,technology,51,imo,emotional-shield,Kinda the dietary fiber cheat imo; all I gotta do is consistently eat 1 wrap a day.,0.361,medial,3,-0.4588,negative,none,False,True,False
+374,technology,139,maybe,plausibility,"You cannot trust code you didn’t build from a chain you fully control, and even then, maybe not.",0.927,final,1,-0.4023,negative,other,False,False,True
+375,technology,105,about,approximator,I don't understand why people in this subreddit get so bothered about anthropomorphizing.,0.719,medial,1,-0.4572,negative,verb_form,False,True,False
+375,technology,105,about,approximator,"*How else are you supposed to talk about AI?* 
+
+The outcomes of AI are human like.",0.427,medial,1,0.3612,positive,other,False,False,False
+375,technology,105,about,approximator,"An outcomes-focused framing isn't naive, it's probably how most people *should* think about AI in practical contexts.",0.735,medial,1,0.2057,positive,other,False,False,False
+375,technology,105,about,approximator,"We've been anthropomorphizing computers since forever, since it's the most straightforward way to talk about them.",0.912,final,1,0.0,neutral,other,False,False,False
+375,technology,105,probably,plausibility,"An outcomes-focused framing isn't naive, it's probably how most people *should* think about AI in practical contexts.",0.393,medial,1,0.2057,positive,other,False,False,False
+376,technology,75,i think,shield,"It is sad how few people know just how amazing the Voyager program still is
+
+While they sit around being amazed by chocolate on Pringles or whatever the latest brain eating rot is out there, truly ama",0.954,final,2,0.7783,positive,none,False,False,False
+376,technology,75,around,approximator,"It is sad how few people know just how amazing the Voyager program still is
+
+While they sit around being amazed by chocolate on Pringles or whatever the latest brain eating rot is out there, truly ama",0.3,medial,1,0.7783,positive,auxiliary_VP,False,False,False
+376,technology,75,may,authorial-doubt,Belief that the human race is so much better than what some of our species may make us feel,0.824,final,2,0.4902,positive,other,False,False,False
+377,technology,177,might,authorial-doubt,"You'll notice some websites might look different or load slower, and you won't receive FaceTime calls from people you haven't called before.",0.25,medial,2,0.0,neutral,other,False,False,False
+378,technology,89,could,authorial-doubt,Then at night your AC surely doesn't run mon-stop....you could get by with 1 ton of cooling system.,0.596,medial,2,0.4404,positive,other,False,False,False
+378,technology,89,maybe,plausibility,"But you only need it for 8-10 hours, so cut that in more than half, maybe 1.5 tons of ice total.",0.708,medial,1,-0.5591,negative,other,False,False,False
+379,technology,108,probably,plausibility,It’s also probably why Apple has been relatively slow/absent when it comes to shoving AI slop down everyone’s throats.,0.093,initial,1,0.0,neutral,other,False,False,False
+380,technology,12,might,authorial-doubt,I might have some unmicrowaved popcorn for it somewhere 'round 'ere.,0.029,initial,2,0.0,neutral,auxiliary_VP,False,True,False
+381,technology,44,could,authorial-doubt,"In the story it says his original post on X was answering if the person had been fired
+
+
+He said no, that they have full trust on the person and proceeded to say it was a process failure that anyone c",0.913,final,2,-0.3182,negative,none,True,False,True
+382,technology,13,might,authorial-doubt,With 30k laid off though they might aswell just start a competing brand,0.423,medial,2,0.0,neutral,other,False,False,False
+383,technology,15,could,authorial-doubt,If they had only waited 2 days they could have blamed the layoff on it,0.514,medial,2,-0.4767,negative,auxiliary_VP,False,False,False
+384,technology,77,could,authorial-doubt,>Could you imagine the fallout if when a billionaire says “pay for something you didn’t purchase” we all just had to pay.,0.008,initial,2,-0.1027,negative,pronoun_subject,False,False,False
+385,technology,41,may,authorial-doubt,"Despite what reddit may claim, I would bet a significant amount of piracy is simply that people are poor.",0.19,initial,2,-0.3182,negative,other,False,True,False
+386,technology,48,maybe,plausibility,"I remember maybe a decade ago, sitting in a beer garden in Bristol on a sunny summer afternoon, ordering a pair of sunnies setting the location as the pub, and them turning up a couple of hours later.",0.055,initial,1,0.4215,positive,determiner_NP,False,True,False
+387,technology,29,imo,emotional-shield,Sony TVs were the best in the LCD era imo.,0.905,final,3,0.6369,positive,none,False,False,False
+388,technology,84,could,authorial-doubt,"It won't quite net out as a chart, because I excluded minor line items and they had existing cash on their balance sheet that they could use for buybacks/debt, but as a high level overview it's close ",0.489,medial,2,-0.1779,negative,other,False,True,False
+389,technology,43,i think,shield,I think the most knee-saving is the Bosch motor in my bike.,0.0,initial,2,0.0,neutral,determiner_NP,False,True,False
+389,technology,43,may,authorial-doubt,"But honestly this ""floating"" is not a bad idea because depending on your sole's profile, you may else end up in an awkward foot position with these little bolts sticking out.",0.54,medial,2,0.783,positive,other,True,False,True
+390,technology,162,about,approximator,"We still don't use it because of ethical concerns about the training data and the pushback from students, but from a practical standpoint, it seems superior.",0.338,medial,1,0.7845,positive,determiner_NP,False,False,False
+390,technology,162,kind of,approximator,So there are only disagreements on scores in 2-5% of cases depending on the kind of assignment.,0.8,medial,1,-0.4215,negative,other,False,False,False
+390,technology,162,around,approximator,So it appears to be slightly better than human teaching assistants at grading lower division coursework and it would be possible to provide feedback to students within minutes rather than 3-5 business,0.882,final,1,0.1045,positive,none,False,False,False
+391,technology,146,i think,shield,"EDIT: Somewhat off topic, but: While I too share Reddit's distrust of the common man, I think even the common man understands that AI is unlikely to possess moral agency that way.",0.486,medial,2,-0.2263,negative,other,False,True,False
+391,technology,146,somewhat,approximator,"EDIT: Somewhat off topic, but: While I too share Reddit's distrust of the common man, I think even the common man understands that AI is unlikely to possess moral agency that way.",0.039,initial,1,-0.2263,negative,other,False,True,False
+391,technology,146,may,authorial-doubt,"(Ok, they probably should have used ""may"" and not ""will"", I'll give you that.)
+
+Is that any more wrong than saying ""cigarettes will kill you"".",0.261,medial,2,-0.8439,negative,none,True,True,True
+391,technology,146,probably,plausibility,"(Ok, they probably should have used ""may"" and not ""will"", I'll give you that.)
+
+Is that any more wrong than saying ""cigarettes will kill you"".",0.07,initial,1,-0.8439,negative,other,True,True,True
+392,technology,56,around,approximator,“ Around one in four people in China use these services.,0.036,initial,1,0.0,neutral,other,False,False,False
+392,technology,56,around,approximator,"Around 200 million workers, up to 40% of China’s urban workforce, rely on digital platforms for employment.",0.0,initial,1,0.0,neutral,other,False,False,False
+393,technology,39,i think,shield,I think there was at least one that was never returned.,0.0,initial,2,0.0,neutral,other,False,True,True
+394,technology,35,kind of,approximator,ConEd is its own kind of scam.,0.6,medial,1,-0.6115,negative,other,False,False,False
+395,technology,121,about,approximator,"Reddit was the so-called ""Front Page of the Internet"" because it had a collection of all the stuff people were interested in or caring about when you visited it.",0.845,final,1,0.7096,positive,other,False,False,False
+395,technology,121,about,approximator,Now you visit r/all and it's localized unimportant bullshit I don't care about but the algorithms think I would because of where I live.,0.544,medial,1,-0.5946,negative,other,True,True,False
+395,technology,121,could,authorial-doubt,"When major events occur, r/all could get dominated by it.",0.579,medial,2,0.0,neutral,other,False,False,False
+395,technology,121,perhaps,plausibility,"By removing that and personalizing your feed to where you live, they've (perhaps intentionally, given DHS's pressure) undermined the ability for people to be informed and coordinated.",0.41,medial,1,-0.34,negative,adverb,False,False,False
+396,technology,25,around,approximator,Back before smartphones were even a thing I still managed to use maps to get around,0.928,final,1,0.0,neutral,none,False,True,False
+397,technology,99,i think,shield,"I think the big disconnect here is people equate ai to language models now, but it’s not ChatGPT reading these images like most people assume.",0.0,initial,2,0.5023,positive,determiner_NP,False,True,True
+398,technology,64,i think,shield,In the UK I think it’s really more of a housing issue than an infrastructure issue.,0.12,initial,2,0.0,neutral,pronoun_subject,True,True,False
+398,technology,64,around,approximator,There are plenty of places to charge around me but the houses and streets are not equipped to deal with it.,0.346,medial,1,0.0,neutral,other,False,True,True
+399,technology,50,i guess,shield,"""I don't do art for money.""
+
+I guess it'd work less well if I was a musician or whatever, but it seems to shut that line off conversation down.",0.217,medial,2,0.1036,positive,pronoun_subject,False,True,False
+399,technology,50,about,approximator,"I found an answer for this, after years of being hit with it every time I talked about some fun project.",0.779,medial,1,0.5106,positive,other,False,True,False
+400,worldnews,107,may,authorial-doubt,The F-35 may have been doing something probably a bit stupid to get hit like that.,0.122,initial,2,-0.2263,negative,auxiliary_VP,True,False,False
+400,worldnews,107,probably,plausibility,"The F-35 and A-10 both seem to have been hit by short range, low power weapons probably IR guided (rather than radio) which can never really be suppressed.",0.51,medial,1,-0.6124,negative,other,False,False,True
+400,worldnews,107,probably,plausibility,The F-35 may have been doing something probably a bit stupid to get hit like that.,0.488,medial,1,-0.2263,negative,determiner_NP,True,False,False
+400,worldnews,107,probably,plausibility,"The US SEAD doesn’t seem to be as complete as they thought, but it’s probably accurate that the US can hit targets at will given that an F-15 was flying anywhere close to the area (and hadn’t been sho",0.324,medial,1,0.0,neutral,other,False,False,False
+401,worldnews,65,may,authorial-doubt,This submission from bbc.com is behind a dynamic paywall and may be unavailable in the United States.,0.604,medial,2,0.6597,positive,auxiliary_VP,False,False,False
+402,worldnews,162,i suppose,shield,I suppose they can work to apply economic pressure on the US to force them back while opening up diplomatic talks with \[insert Iranian leader who the US hasn't shot here\].,0.069,initial,2,-0.296,negative,pronoun_subject,False,True,False
+402,worldnews,162,about,approximator,The US needs to remove Mango Mussolini (the guy who really doesn't like anyone talking about his good friend Jeffrey Epstein).,0.714,medial,1,0.5735,positive,determiner_NP,False,False,False
+403,worldnews,44,about,approximator,It makes you think about all the intelligence officials who enabled this and looked the other way over the last decade.,0.16,initial,1,0.4767,positive,other,False,False,False
+403,worldnews,44,could,authorial-doubt,Anyone with half a brain could see this coming.,0.532,medial,2,0.0,neutral,other,False,False,False
+404,worldnews,84,might,authorial-doubt,"If the government follows this security victory with genuine social and economic justice for the Adivasi communities, it might stick.",0.91,final,2,0.7311,positive,other,False,False,False
+404,worldnews,84,could,authorial-doubt,"If it’s just a cover for more mining and corporate expansion, we could see a resurgence in a different form.",0.602,medial,2,0.0,neutral,other,False,False,False
+405,worldnews,20,i believe,shield,I believe he is saying that Trump keeps helping Russia and China.,0.0,initial,2,0.296,positive,pronoun_subject,False,True,False
+406,worldnews,70,kinda,approximator,Kinda fucked.,0.231,medial,1,-0.6258,negative,verb_form,False,False,False
+407,worldnews,44,could,authorial-doubt,You could interpret it as Ukraine launching more drones than Russia.,0.059,initial,2,0.0,neutral,other,False,False,False
+408,worldnews,74,could,authorial-doubt,Your link could help readers better understand this issue.,0.19,initial,2,0.6808,positive,other,True,False,False
+409,worldnews,170,about,approximator,"> The consequences of the assault actions of the 425th Assault Battalion ""Skała"" in attempts to reach Pokrovsk
+
+> 🔥 We often laugh about the enemy, who advances in a column of vehicles in open terrain",0.576,medial,1,-0.8689,negative,determiner_NP,False,False,False
+409,worldnews,170,about,approximator,But what about Ukrainian commanders who do the same — this is the question that Sergei Sternenko raised today in his post.,0.09,initial,1,0.0,neutral,other,False,False,False
+409,worldnews,170,around,approximator,"At the same time, the enemy has full dominance of FPV drones around all of Pokrovsk.",0.774,medial,1,-0.4019,negative,other,False,False,False
+410,worldnews,29,kind of,approximator,China can give them though but giving these kind of military equipment to Pakistan is burdening the world with instability.,0.358,medial,1,0.0,neutral,other,False,False,False
+411,worldnews,23,i believe,shield,I believe the Busheher plant is a civilian nuclear plant and it’s been around since the Shah so it’s not exactly a secret.,0.0,initial,2,0.0,neutral,determiner_NP,False,True,True
+411,worldnews,23,around,approximator,I believe the Busheher plant is a civilian nuclear plant and it’s been around since the Shah so it’s not exactly a secret.,0.582,medial,1,0.0,neutral,other,False,True,True
+412,worldnews,26,might,authorial-doubt,"That’s the point: it’s coming from a source not trying to manipulate the US markets during US market hours, so it might actually be true.",0.832,final,2,0.4215,positive,adverb,False,False,True
+413,worldnews,11,could,authorial-doubt,It could have been avoided if Americans hadn't voted for him.,0.049,initial,2,-0.34,negative,auxiliary_VP,False,False,False
+414,worldnews,10,kind of,approximator,I kind of wonder that too.,0.077,initial,1,0.0,neutral,other,False,True,False
+415,worldnews,74,could,authorial-doubt,Your link could help readers better understand this issue.,0.19,initial,2,0.6808,positive,other,True,False,False
+416,worldnews,17,imo,emotional-shield,"Sounds more like ukraine hit 148 targets with drones imo, these drones were coming down on purpose.",0.535,medial,3,0.4201,positive,none,False,False,False
+417,worldnews,49,i think,shield,Once the videos circulate of Americans getting their bodies blown away by drones I think the tone changes real fuckin quick.,0.669,medial,2,0.0,neutral,determiner_NP,False,True,False
+418,worldnews,65,may,authorial-doubt,This submission from bbc.com is behind a dynamic paywall and may be unavailable in the United States.,0.604,medial,2,0.6597,positive,auxiliary_VP,False,False,False
+419,worldnews,63,might,authorial-doubt,I can only wonder at who might have logistical & intellectual superiority through this conflict.,0.271,medial,2,0.5267,positive,auxiliary_VP,False,True,False
+419,worldnews,63,probably,plausibility,It's almost as if they've had several decades to plan for what they probably assumed would be a vastly more coordinated attack against their soil!,0.466,medial,1,-0.5676,negative,verb_form,False,False,False
+420,worldnews,72,i guess,shield,"Short of forcing their way into all apartments looking for signs of current habitation (though, this is China, I guess), what can the government do?",0.757,medial,2,0.0,neutral,none,False,True,False
+421,worldnews,57,could,authorial-doubt,Didn't Iran literally say anyone except Israeli and American ships could pass as long as they paid a toll?,0.632,medial,2,0.0,neutral,other,False,False,False
+422,worldnews,46,i think,shield,They don’t belong to anyone else but the Mexican people and I think they should stay here.,0.667,medial,2,0.0,neutral,pronoun_subject,False,True,False
+423,worldnews,15,probably,plausibility,They'll probably tease stripping the pope of citizenship for not bending to the christo-fascist spiel,0.079,initial,1,-0.3182,negative,other,False,False,True
+424,worldnews,28,i think,shield,"I think people were very displeased that Sinwar was incarcerated, had a brain tumor treated while incarcerated which saved his life, released, and then he planned oct 7.",0.0,initial,2,-0.4576,negative,other,False,True,False
+425,worldnews,16,could,authorial-doubt,"If he had spied for russia, then he could have get an governmental position under Orban...",0.4,medial,2,0.0,neutral,auxiliary_VP,False,False,False
+426,worldnews,47,about,approximator,"Why is there a 2005 plaque about renovating ""Villa Mussolini""???",0.422,medial,1,0.0,neutral,verb_form,False,False,False
+426,worldnews,47,maybe,plausibility,Maybe they can start by renaming the damn thing?,0.0,initial,1,-0.4019,negative,pronoun_subject,False,False,False
+427,worldnews,91,could,authorial-doubt,Otherwise I dont see how looking after the condemned for life which could be 20-30 yrs or more can end up being less expensive than an execution with short term.,0.435,medial,2,-0.4404,negative,auxiliary_VP,False,True,False
+428,worldnews,12,could,authorial-doubt,He could have just been listening to the line without India's knowledge.,0.042,initial,2,0.0,neutral,auxiliary_VP,False,False,False
+429,worldnews,33,could,authorial-doubt,The Iranians are not overly fond of their neighbours and could use the extra cash from elevated oil prices.,0.561,medial,2,-0.3412,negative,other,False,False,True
+430,worldnews,12,around,approximator,They should pull an A10 and build the drone around the gun,0.759,medial,1,-0.34,negative,determiner_NP,False,False,False
+431,worldnews,65,may,authorial-doubt,This submission from bbc.co.uk is behind a dynamic paywall and may be unavailable in the United States.,0.612,medial,2,0.6597,positive,auxiliary_VP,False,False,False
+432,worldnews,118,i guess,shield,hes going to put himself first and the rest of the world is going to deal it i guess.,0.929,final,2,0.0,neutral,none,False,True,False
+432,worldnews,118,i feel,emotional-shield,i feel like he thought that Iran would immediately fall and transition to a government that would cater to him after killing their top guy and things would settle like Venezuela did when they captured,0.005,initial,3,0.1027,positive,other,False,True,False
+433,worldnews,10,probably,plausibility,Probably cost them a billion to rescue him too 🤣,0.0,initial,1,0.7579,positive,other,False,False,False
+434,worldnews,29,may,authorial-doubt,Honestly it may be the only good thing to come from this war….,0.194,initial,2,0.7096,positive,auxiliary_VP,False,False,False
+435,worldnews,13,probably,plausibility,"Kazakhstan, Russia, Norway, and other oil-rich countries are probably exceptions to this list",0.656,medial,1,0.0,neutral,other,False,False,False
+436,worldnews,69,probably,plausibility,"Also some people are so poor, and have been abandoned by administrations of every party that they're probably right in saying that nothing will change for them.",0.644,medial,1,-0.6476,negative,other,False,False,True
+437,worldnews,21,probably,plausibility,"Operation ""let someone else do our dirty work for us"" as a working title probably didn't instill a lot of confidence",0.629,medial,1,0.1027,positive,other,False,False,False
+438,worldnews,11,maybe,plausibility,Maybe ask Trump/Nethanyahu to scale back their war on Iran instead?,0.0,initial,1,-0.5994,negative,other,False,False,False
+439,worldnews,58,i believe,shield,"I believe in French law, a sentence in absentia gives you automatically a retrial when caught.",0.0,initial,2,0.0772,positive,other,False,True,False
+440,worldnews,218,i think,shield,"I remembered this quote from JD Vance from last year and posted it in another thread:
+
+>""I think a lot of European nations were right about our invasion of Iraq.",0.553,medial,2,0.0,neutral,determiner_NP,False,True,False
+440,worldnews,218,about,approximator,"I remembered this quote from JD Vance from last year and posted it in another thread:
+
+>""I think a lot of European nations were right about our invasion of Iraq.",0.832,final,1,0.0,neutral,determiner_NP,False,True,False
+440,worldnews,218,about,approximator,I used to have a bit of respect for Kellogg because he seemed to be the only person who cared about Ukraine.,0.889,final,1,0.7096,positive,other,False,True,False
+440,worldnews,218,kind of,approximator,"It was kind of your fault that we invaded Iraq"".",0.146,initial,1,-0.4019,negative,determiner_NP,False,False,False
+440,worldnews,218,could,authorial-doubt,"And frankly, if the Europeans had been a little more independent, and a little more willing to stand up, then maybe we could have saved the entire world from the strategic disaster that was the Americ",0.447,medial,2,-0.3182,negative,auxiliary_VP,False,False,False
+440,worldnews,218,maybe,plausibility,"And frankly, if the Europeans had been a little more independent, and a little more willing to stand up, then maybe we could have saved the entire world from the strategic disaster that was the Americ",0.414,medial,1,-0.3182,negative,pronoun_subject,False,False,False
+441,worldnews,17,i guess,shield,I guess they don't need nuclear weapons after all.,0.0,initial,2,0.3412,positive,pronoun_subject,False,True,False
+441,worldnews,17,could,authorial-doubt,Iran could easily do the same to Israel.,0.125,initial,2,0.34,positive,adverb,False,False,False
+442,worldnews,10,kind of,approximator,"Things that make you go ""that's kind of weird innit?""",0.604,medial,1,-0.2484,negative,other,False,False,False
+443,worldnews,35,i suppose,shield,"As for tolling, I suppose it would depend on if it’s classified as international waterways or not.",0.163,initial,2,0.0,neutral,pronoun_subject,False,True,True
+443,worldnews,35,probably,plausibility,(And then then they’d probably be contesting that classification too),0.319,medial,1,0.0,neutral,auxiliary_VP,False,False,False
+444,worldnews,74,could,authorial-doubt,Your link could help readers better understand this issue.,0.19,initial,2,0.6808,positive,other,True,False,False
+445,worldnews,41,might,authorial-doubt,Might be good for the water supply at least.,0.0,initial,2,0.4404,positive,auxiliary_VP,False,False,False
+445,worldnews,41,maybe,plausibility,Maybe Isfahan can have a river again.,0.0,initial,1,0.0,neutral,other,False,False,False
+445,worldnews,41,maybe,plausibility,"If there is some replenishment of the water table and the dams let it through, maybe something good can come of this for ordinary folk.",0.585,medial,1,0.4404,positive,verb_form,False,False,False
+446,worldnews,65,about,approximator,"Seriously, i feel desperate that i have to keep telling my parents about AI gen fake reels , stories that are made up or not existed.",0.504,medial,1,-0.7269,negative,other,False,True,True
+446,worldnews,65,about,approximator,The whole  social media world seems they did   nothing to handle about this.,0.882,final,1,0.0,neutral,determiner_NP,False,False,True
+446,worldnews,65,i feel,emotional-shield,"Seriously, i feel desperate that i have to keep telling my parents about AI gen fake reels , stories that are made up or not existed.",0.083,initial,3,-0.7269,negative,other,False,True,True
+447,worldnews,13,kind of,approximator,This is the kind of nuanced geopolitics take I come to Reddit for,0.185,initial,1,0.0,neutral,verb_form,False,True,False
+448,worldnews,17,may,authorial-doubt,"May Russia’s downfall come quickly or better yet, may Putin get too close to his own window.",0.0,initial,2,0.4404,positive,other,False,False,False
+448,worldnews,17,may,authorial-doubt,"May Russia’s downfall come quickly or better yet, may Putin get too close to his own window.",0.543,medial,2,0.4404,positive,other,False,False,False
+449,worldnews,44,kinda,approximator,I thought it kinda made sense for China to be leading.,0.241,medial,1,0.0,neutral,other,False,True,False
+450,worldnews,13,i believe,shield,"I believe they seed many of them, and water the ones that grow.",0.0,initial,2,0.0,neutral,pronoun_subject,False,True,False
+451,worldnews,115,i think,shield,The number of schools is dwindling but I think there are still about 100 of them left.,0.5,medial,2,0.0387,neutral,other,False,True,False
+451,worldnews,115,i think,shield,"They used to get funding from the North Korean government but I think that's dried up now so they rely on funding from the local Japanese governments, donations, and school fees.",0.371,medial,2,0.0,neutral,determiner_NP,False,True,False
+451,worldnews,115,about,approximator,The number of schools is dwindling but I think there are still about 100 of them left.,0.779,medial,1,0.0387,neutral,other,False,True,False
+452,worldnews,27,i think,shield,"I think that could happen if a foreign superpower repeatedly bombed the crap out of Morrocco, and murdered the country's leader and three steps of inherited power.",0.0,initial,2,-0.7906,negative,determiner_NP,False,True,False
+452,worldnews,27,could,authorial-doubt,"I think that could happen if a foreign superpower repeatedly bombed the crap out of Morrocco, and murdered the country's leader and three steps of inherited power.",0.08,initial,2,-0.7906,negative,other,False,True,False
+453,worldnews,46,sort of,approximator,"Unfortunately, that's the sort of policy that leads to Russia invading Ukraine.",0.329,medial,1,-0.34,negative,other,False,False,False
+454,worldnews,82,kind of,approximator,"At that point some kind of ultimatum is made by the coalition, and if Iran doesn't comply, we begin taking the tiny islands in the straight.",0.15,initial,1,0.2263,positive,other,False,False,False
+455,worldnews,10,i think,shield,I think the Iranians are formally calling it a toll,0.0,initial,2,0.0,neutral,determiner_NP,False,True,False
+456,worldnews,41,could,authorial-doubt,If there's one person that could go broke at a billion it's him,0.444,medial,2,-0.4215,negative,other,False,False,False
+457,worldnews,33,could,authorial-doubt,I'd guess that you could blowup the power lines leaving the plant to cut power without blowing up the whole plant.,0.167,initial,2,-0.2732,negative,other,False,True,False
+458,worldnews,37,i think,shield,I think he got the better end of the deal in his fallout with the royal family.,0.013,initial,2,0.4404,positive,pronoun_subject,False,True,False
+458,worldnews,37,maybe,plausibility,Harry was photographed skiing with Eileen Gu and Justin Trudeau in Montana a couple of days ago (maybe still is).,0.858,final,1,0.0,neutral,other,False,False,False
+459,worldnews,82,may,authorial-doubt,"This is all theory vs practice though, so late April to late May is how long this conflict can go on legally without Congressional approval.",0.436,medial,2,-0.583,negative,auxiliary_VP,False,False,False
+460,worldnews,22,around,approximator,"There's a profound comedic irony to your comment given that, per capita, Cuba has around 50% more prisoners than the US.",0.683,medial,1,-0.2716,negative,other,False,False,False
+461,worldnews,73,could,authorial-doubt,"The Islamic Revolutionary Guard Corps (IRGC) has threatened to strike 18 US technology and defense-related companies operating in the Middle East, warning the action could begin as early as tomorrow n",0.675,medial,2,-0.7096,negative,other,False,False,False
+462,worldnews,34,perhaps,plausibility,"Perhaps, some recent construction projects blocked the waterway?",0.0,initial,1,-0.2732,negative,none,False,False,False
+462,worldnews,34,i feel,emotional-shield,"People were shocked the first time it happened, but I feel like I have been hearing the same news for several years in a row now.",0.403,medial,3,0.3818,positive,other,False,True,False
+463,worldnews,102,i guess,shield,So I guess we'll see what happens tonight/tomorrow.,0.098,initial,2,0.0,neutral,pronoun_subject,False,True,False
+463,worldnews,102,could,authorial-doubt,They essentially said that anyone that wasn't Isreal and the US could transit the strait as long as they pay whatever the toll was.,0.489,medial,2,-0.1027,negative,other,False,False,False
+464,worldnews,62,in my opinion,emotional-shield,They are not similar in my opinion.,0.6,medial,3,0.0,neutral,none,False,True,True
+465,worldnews,91,about,approximator,Now Lebanon is about to have 15% of its land occupied and Israel may do a Sinai on Lebanon.,0.231,medial,1,0.0,neutral,other,False,False,False
+465,worldnews,91,may,authorial-doubt,Now Lebanon is about to have 15% of its land occupied and Israel may do a Sinai on Lebanon.,0.78,medial,2,0.0,neutral,auxiliary_VP,False,False,False
+466,worldnews,16,could,authorial-doubt,Better for us than Gaddafi funding every destabilizing psycho group that he could funnel money into.,0.76,medial,2,0.4588,positive,other,False,False,False
+467,worldnews,65,about,approximator,"Seriously, i feel desperate that i have to keep telling my parents about AI gen fake reels , stories that are made up or not existed.",0.504,medial,1,-0.7269,negative,other,False,True,True
+467,worldnews,65,about,approximator,The whole  social media world seems they did   nothing to handle about this.,0.882,final,1,0.0,neutral,determiner_NP,False,False,True
+467,worldnews,65,i feel,emotional-shield,"Seriously, i feel desperate that i have to keep telling my parents about AI gen fake reels , stories that are made up or not existed.",0.083,initial,3,-0.7269,negative,other,False,True,True
+468,worldnews,86,i guess,shield,Just to also vent I guess it has been so irritating to watch conservatives turn against the military for years and make long speeches about how we need to become isolationist again to then just turn a,0.042,initial,2,-0.4882,negative,pronoun_subject,False,True,False
+468,worldnews,86,about,approximator,Just to also vent I guess it has been so irritating to watch conservatives turn against the military for years and make long speeches about how we need to become isolationist again to then just turn a,0.315,medial,1,-0.4882,negative,other,False,True,False
+468,worldnews,86,around,approximator,Just to also vent I guess it has been so irritating to watch conservatives turn against the military for years and make long speeches about how we need to become isolationist again to then just turn a,0.468,medial,1,-0.4882,negative,none,False,True,False
+469,worldnews,75,maybe,plausibility,"It should be ""Hell will reign [sic] down."" If media didn't hide how he is stupid on the little things, then maybe we would not be watching a huge dumbass making  colossally bad decisions that will mir",0.489,medial,1,-0.9229,negative,pronoun_subject,True,False,True
+470,worldnews,150,i think,shield,I think the mentality is that direct payments to small farms helps redistribute wealth to areas that would otherwise be under-served while also preserving the quality and cultural heritage of uniquely,0.0,initial,2,0.7003,positive,determiner_NP,False,True,False
+470,worldnews,150,i think,shield,"On the one hand, I think protecting small businesses against the economy of scale that massive conglomerates can attain *is* important to maintain culture and prevent enshittification...",0.091,initial,2,0.6249,positive,verb_form,False,True,False
+471,worldnews,30,might,authorial-doubt,I don't want to put words in your mouth here but are you suggesting that Iran might resort to what could be interpreted as large scale attacks on American soil?,0.487,medial,2,-0.6074,negative,other,False,True,False
+471,worldnews,30,could,authorial-doubt,I don't want to put words in your mouth here but are you suggesting that Iran might resort to what could be interpreted as large scale attacks on American soil?,0.619,medial,2,-0.6074,negative,auxiliary_VP,False,True,False
+472,worldnews,119,around,approximator,"Until we turn ourselves around and build a moral economy that works for everyone, we will continue to send the smartest people to do the least productive and most fraudulent work, and deserve every in",0.128,initial,1,0.1298,positive,other,False,False,False
+472,worldnews,119,probably,plausibility,"Not surprising that South Korea is catching up, and probably better for the world as well.",0.6,medial,1,0.4915,positive,other,False,False,True
+473,worldnews,40,possibly,plausibility,">In geopolitics, an invasion typically refers to a military offensive in which a polity sends combatants, usually in large numbers, to forcefully enter the territory of another polity,[1] with either ",0.813,final,1,-0.4588,negative,none,False,False,False
+474,worldnews,36,could,authorial-doubt,Could it be complete BS from the Iranian regime?,0.0,initial,2,0.0,neutral,pronoun_subject,False,False,False
+475,worldnews,15,could,authorial-doubt,"When they do, could you lend me a few bucks?",0.318,medial,2,0.0,neutral,pronoun_subject,False,True,False
+476,worldnews,30,could,authorial-doubt,"did not think much could shock me in this war after 1500 days but
+
+[https://www.youtube.com/watch?v=8HNCui-b7UY](https://www.youtube.com/watch?v=8HNCui-b7UY)
+
+at 06:30 these russian men have been redu",0.081,initial,2,-0.6088,negative,other,False,True,True
+477,worldnews,56,kind of,approximator,These kind of news used to be concerning.,0.146,initial,1,0.0,neutral,other,False,False,False
+477,worldnews,56,perhaps,plausibility,"But with governments and corporates all over the world making a heavy push into AI, robotics and automation with the specific goal of destroying jobs, perhaps the only way the next generation would st",0.571,medial,1,-0.7096,negative,determiner_NP,False,False,False
+478,worldnews,113,could,authorial-doubt,But he could excommunicate Vance who is supposedly catholic.,0.117,initial,2,0.0,neutral,other,False,False,False
+478,worldnews,113,could,authorial-doubt,"Trump wouldn't care, but others could care, not pleasant either.",0.531,medial,2,-0.0173,neutral,other,False,False,True
+479,worldnews,260,might,authorial-doubt,"https://www.businessinsider.com/russias-ex-president-ukraine-might-not-even-exist-on-the-world-map-in-2-years-2022-6
+
+> Dmitry Medvedev ""Ukraine might not exist in two years""
+
+https://www.atlanticcoun",0.142,initial,2,0.0,neutral,other,False,False,True
+479,worldnews,260,might,authorial-doubt,"https://www.businessinsider.com/russias-ex-president-ukraine-might-not-even-exist-on-the-world-map-in-2-years-2022-6
+
+> Dmitry Medvedev ""Ukraine might not exist in two years""
+
+https://www.atlanticcoun",0.333,medial,2,0.0,neutral,other,False,False,True
+479,worldnews,260,could,authorial-doubt,"maybe, it depends, could be ok, may not be.",0.535,medial,2,0.0,neutral,auxiliary_VP,False,False,True
+479,worldnews,260,may,authorial-doubt,"maybe, it depends, could be ok, may not be.",0.837,final,2,0.0,neutral,other,False,False,True
+479,worldnews,260,possibly,plausibility,"But saying ""possibly even desalination plants"", that's a big no typically.",0.216,medial,1,-0.4215,negative,other,True,False,True
+479,worldnews,260,maybe,plausibility,"maybe, it depends, could be ok, may not be.",0.093,initial,1,0.0,neutral,none,False,False,True
+480,worldnews,13,may,authorial-doubt,"Post ""May"" and then ""2027""",0.308,medial,2,0.0,neutral,none,False,False,False
+481,worldnews,17,could,authorial-doubt,"To be fair, Putin could probably put back some nuclear missiles in Cuba and Trump wouldn't mind.",0.188,initial,2,0.3182,positive,adverb,False,False,False
+481,worldnews,17,probably,plausibility,"To be fair, Putin could probably put back some nuclear missiles in Cuba and Trump wouldn't mind.",0.25,medial,1,0.3182,positive,other,False,False,False
+482,worldnews,33,could,authorial-doubt,As time goes on it seems that they completely failed to grasp the difference between what they could do in Venezuela and what they could do in Iran.,0.642,medial,2,-0.5563,negative,auxiliary_VP,True,False,False
+482,worldnews,33,could,authorial-doubt,As time goes on it seems that they completely failed to grasp the difference between what they could do in Venezuela and what they could do in Iran.,0.885,final,2,-0.5563,negative,auxiliary_VP,True,False,False
+483,worldnews,55,around,approximator,I would imagine with how many of even the local policemen have been drafted/volunteered at this point there’s hardly anyone to go around and securely conscript en masse.,0.769,medial,1,0.34,positive,other,False,True,False
+484,worldnews,36,around,approximator,France was planning on using a little nuke first thing as a warning that they weren't fucking around.,0.931,final,1,-0.34,negative,none,False,False,False
+485,worldnews,45,maybe,plausibility,They mingled for maybe two days?,0.531,medial,1,0.0,neutral,other,False,False,False
+486,worldnews,113,about,approximator,Its not just about US bases.,0.5,medial,1,0.0,neutral,other,False,False,True
+486,worldnews,113,kind of,approximator,"It makes me kind of see if a nuke developed itll become less a tit for tat, and will instead become a ""I shoot you, you shoot me back and ill nuke you"".",0.099,initial,1,-0.765,negative,other,False,True,False
+487,worldnews,40,i think,shield,I think you underestimate how little any country wants to give another nukes.,0.0,initial,2,-0.296,negative,pronoun_subject,False,True,False
+487,worldnews,40,might,authorial-doubt,Sure you might like Iran today but tomorrow who knows.,0.167,initial,2,0.34,positive,other,False,False,False
+488,worldnews,37,i think,shield,I think he got the better end of the deal in his fallout with the royal family.,0.013,initial,2,0.4404,positive,pronoun_subject,False,True,False
+488,worldnews,37,maybe,plausibility,Harry was photographed skiing with Eileen Gu and Justin Trudeau in Montana a couple of days ago (maybe still is).,0.858,final,1,0.0,neutral,other,False,False,False
+489,worldnews,23,might,authorial-doubt,"USA might lose strategically, but the military dominance is crazy.",0.091,initial,2,-0.4118,negative,other,False,False,False
+490,worldnews,74,might,authorial-doubt,"Knowing he's going to get the death penalty, he might think it a good idea to commit further crimes, they're not exactly going to give him the death penalty twice...",0.303,medial,2,-0.8658,negative,other,False,False,True
+491,worldnews,84,around,approximator,while Israel is currently the biggest threat to Jewish people's safety around the world I still think we should take every case of these antisemitic attacks very seriously and prosecute the perpetrato,0.301,medial,1,-0.8155,negative,determiner_NP,False,True,False
+492,worldnews,213,about,approximator,I don't know what it is about America but it's so good at winning battles while losing wars.,0.283,medial,1,-0.1512,negative,other,False,True,False
+492,worldnews,213,perhaps,plausibility,"And their ability to threaten local allies is not only still intact, it is proven that Iran can seriously hurt anyone in the region despite having no air force, no long to medium range air defences, n",0.855,final,1,-0.7582,negative,none,True,False,True
+493,worldnews,24,could,authorial-doubt,"I'm sure that the ones that remain are celebrating right now, imagine how much corrupt shit could be explained away by this strike alone!",0.672,medial,2,-0.1323,negative,auxiliary_VP,False,True,False
+494,worldnews,91,i think,shield,">“I think that people can see that what Trump has done in the Middle East is going to cause economic challenges all around the world, with potentially higher inflation, weaker growth and weaker tax re",0.005,initial,2,-0.4404,negative,determiner_NP,False,True,False
+494,worldnews,91,around,approximator,">“I think that people can see that what Trump has done in the Middle East is going to cause economic challenges all around the world, with potentially higher inflation, weaker growth and weaker tax re",0.311,medial,1,-0.4404,negative,determiner_NP,False,True,False
+495,worldnews,23,might,authorial-doubt,"This war might literally be Trump’s undoing, a country completely ‘defeated’ does not reject a temporary ceasefire that could allow them to reorient",0.061,initial,2,-0.1882,negative,adverb,False,False,True
+495,worldnews,23,could,authorial-doubt,"This war might literally be Trump’s undoing, a country completely ‘defeated’ does not reject a temporary ceasefire that could allow them to reorient",0.811,final,2,-0.1882,negative,other,False,False,True
+496,worldnews,16,i think,shield,"On the contrary, I think it’s a perfect time.",0.378,medial,2,0.5719,positive,pronoun_subject,False,True,False
+496,worldnews,16,probably,plausibility,"If you ask, you’ll probably get it!",0.543,medial,1,0.0,neutral,other,False,False,False
+497,worldnews,47,around,approximator,"US has placed a naval blockade around Cuba blocking all their energy supply to coerce them to do what US wants 
+
+When Iran did the same thing with strait of hormuz , Trump threatened to obliterate the",0.117,initial,1,-0.8126,negative,other,False,False,False
+498,worldnews,16,i think,shield,I think it’s safe to assume he’s urging people who CAN work from to do that.,0.0,initial,2,0.4404,positive,pronoun_subject,False,True,False
+499,worldnews,27,could,authorial-doubt,"It made Ukraine go ""fine I'll do it myself"" and they ended up kinetically sanctioning a major export terminal that the Russians didn't think Ukraine could hit.",0.937,final,2,0.2023,positive,other,False,True,False
