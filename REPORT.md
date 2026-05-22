@@ -38,4 +38,4 @@ Communities select hedges that match their epistemic context: speculative news d
 - Hyland, K. (1998). *Hedging in Scientific Research Articles*. John Benjamins.
 - Salager-Meyer, F. (1994). Hedges and textual communicative function in medical English written discourse. *English for Specific Purposes*, 13(2), 149–170.
 
-**Code and data:** [GitHub link to be added]
+**Code and data:** https://github.com/Vasylffff/SPC4004-hedging-reddit
